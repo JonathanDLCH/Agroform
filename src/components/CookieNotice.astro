@@ -1,0 +1,50 @@
+<aside class="cookie-notice" data-cookie-notice hidden aria-label="Preferencias de cookies">
+  <div>
+    <p class="eyebrow">Tu privacidad importa</p>
+    <h2>Tú decides tus preferencias</h2>
+    <p>Este sitio solo utiliza almacenamiento técnico para recordar tus preferencias. No activamos cookies analíticas ni publicitarias.</p>
+    <a href="/privacidad#cookies">Conoce más sobre privacidad y cookies</a>
+    <div class="cookie-settings" data-cookie-settings hidden>
+      <label><input type="checkbox" checked disabled /> Técnicas necesarias (siempre activas)</label>
+      <label><input type="checkbox" data-analytics /> Analíticas (actualmente no utilizadas)</label>
+      <label><input type="checkbox" data-advertising /> Publicitarias (actualmente no utilizadas)</label>
+    </div>
+  </div>
+  <div class="cookie-actions">
+    <button type="button" class="button button-small button-outline" data-cookie-reject>Rechazar</button>
+    <button type="button" class="button button-small button-outline" data-cookie-customize>Personalizar</button>
+    <button type="button" class="button button-small button-dark" data-cookie-accept>Aceptar</button>
+    <button type="button" class="button button-small button-dark" data-cookie-save hidden>Guardar preferencias</button>
+  </div>
+</aside>
+
+<script>
+  const notice = document.querySelector<HTMLElement>('[data-cookie-notice]');
+  const settings = document.querySelector<HTMLElement>('[data-cookie-settings]');
+  const customizeButton = document.querySelector<HTMLButtonElement>('[data-cookie-customize]');
+  const acceptButton = document.querySelector<HTMLButtonElement>('[data-cookie-accept]');
+  const saveButton = document.querySelector<HTMLButtonElement>('[data-cookie-save]');
+  const preference = localStorage.getItem('agroform-cookie-preference');
+  if (notice && !preference) notice.hidden = false;
+
+  document.querySelector('[data-cookie-accept]')?.addEventListener('click', () => {
+    localStorage.setItem('agroform-cookie-preference', JSON.stringify({ necessary: true, analytics: true, advertising: true }));
+    if (notice) notice.hidden = true;
+  });
+  document.querySelector('[data-cookie-reject]')?.addEventListener('click', () => {
+    localStorage.setItem('agroform-cookie-preference', JSON.stringify({ necessary: true, analytics: false, advertising: false }));
+    if (notice) notice.hidden = true;
+  });
+  customizeButton?.addEventListener('click', () => {
+    if (settings) settings.hidden = false;
+    customizeButton.hidden = true;
+    if (acceptButton) acceptButton.hidden = true;
+    if (saveButton) saveButton.hidden = false;
+  });
+  saveButton?.addEventListener('click', () => {
+    const analytics = document.querySelector<HTMLInputElement>('[data-analytics]')?.checked ?? false;
+    const advertising = document.querySelector<HTMLInputElement>('[data-advertising]')?.checked ?? false;
+    localStorage.setItem('agroform-cookie-preference', JSON.stringify({ necessary: true, analytics, advertising }));
+    if (notice) notice.hidden = true;
+  });
+</script>

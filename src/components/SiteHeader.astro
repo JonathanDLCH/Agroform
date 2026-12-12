@@ -1,0 +1,33 @@
+---
+const links = [
+  { href: '/nosotros', label: 'Nosotros' },
+  { href: '/soluciones', label: 'Soluciones' },
+  { href: '/beneficios', label: 'Beneficios' },
+  { href: '/infraestructura', label: 'Infraestructura' },
+];
+const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
+const lightHeader = ['/privacidad', '/terminos', '/legales'].includes(currentPath);
+---
+
+<header class:list={['site-header', lightHeader && 'header-light']}>
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="AgroForm México, inicio">
+      <img src="/images/agroform-logo.png" alt="AgroForm" width="513" height="99" />
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-label="Abrir menú" data-menu-button>
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" aria-label="Navegación principal" data-navigation>
+      {links.map((link) => (
+        <a
+          href={link.href}
+          class:list={['nav-link', currentPath === link.href ? 'active' : '']}
+          aria-current={currentPath === link.href ? 'page' : undefined}
+        >
+          {link.label}
+        </a>
+      ))}
+      <a class="button button-small button-dark nav-cta" href="/contacto">Hablemos <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>

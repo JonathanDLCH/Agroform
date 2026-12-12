@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GalleryHero from '../components/GalleryHero.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+const image = (id: string, width = 1900) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=85`;
+---
+
+<BaseLayout title="Beneficios AgroForm" description="Conoce los beneficios de elegir AgroForm: experiencia, seguridad, transparencia, tecnología y un plan integral de jardinería.">
+  <GalleryHero
+    image={image('photo-1501004318641-b39e6451bec6')}
+    imageAlt="Plantas y follaje en un jardín sereno"
+    eyebrow="El valor de elegir AgroForm"
+    title="Cuidamos tu jardín.<br /><em>Y tu tranquilidad.</em>"
+    description="Protegemos el valor de tus espacios verdes con experiencia, formalidad y atención constante."
+    index="04"
+  />
+  <section class="section">
+    <div class="section-inner">
+      <SectionHeading eyebrow="Tu socio estratégico" title="Espacios verdes que se disfrutan y se <em>protegen.</em>" text="Un jardín es mucho más que una vista bonita. Es bienestar, funcionalidad y valor. Nuestro trabajo es ayudarte a mantenerlo en su mejor estado." />
+      <div class="card-grid">
+        <article class="editorial-card" data-reveal><span class="card-number">01 — Experiencia</span><h3>Conocimiento que se nota</h3><p>Un equipo capacitado para atender flora, riego, diseño y mantenimiento con criterios técnicos y cuidado diario.</p></article>
+        <article class="editorial-card" data-reveal><span class="card-number">02 — Formalidad</span><h3>Operación responsable</h3><p>Procesos de seguridad y cumplimiento que ayudan a reducir riesgos laborales y operativos para nuestros clientes.</p></article>
+        <article class="editorial-card" data-reveal><span class="card-number">03 — Tecnología</span><h3>Avances más visibles</h3><p>Herramientas de gestión y reportes para dar seguimiento al trabajo y mantener una comunicación más clara.</p></article>
+        <article class="editorial-card" data-reveal><span class="card-number">04 — Continuidad</span><h3>Un equipo que conoce tu espacio</h3><p>La estabilidad del personal y la supervisión constante favorecen relaciones de confianza y un cuidado coherente.</p></article>
+        <article class="editorial-card" data-reveal><span class="card-number">05 — Plan integral</span><h3>Una ruta para mejorar</h3><p>Nuestro plan de 9 elementos integra diagnóstico, prioridades y acciones para cuidar tus activos verdes.</p></article>
+        <article class="editorial-card" data-reveal><span class="card-number">06 — Flexibilidad</span><h3>Alcances claros, a tu medida</h3><p>Elige entre tres niveles de póliza y definamos juntos la frecuencia, herramientas y atención que necesitas.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="section soft-section">
+    <div class="section-inner split-layout">
+      <div class="split-copy" data-reveal>
+        <p class="eyebrow"><span></span>Diferenciadores clave</p>
+        <h2>El cuidado empieza antes de la primera poda.</h2>
+        <p>Conocer el estado del espacio, planear el trabajo y elegir los recursos adecuados permite que cada acción tenga sentido y que puedas entender cómo evoluciona tu jardín.</p>
+        <ul>
+          <li>Plan Integral de Jardinería AgroForm de 9 elementos.</li>
+          <li>Supervisión y seguimiento adaptados al servicio contratado.</li>
+          <li>Equipo especializado para tareas cotidianas y trabajos específicos.</li>
+          <li>Propuestas sostenibles considerando el entorno y la vegetación local.</li>
+        </ul>
+        <a class="button button-dark" href="/soluciones">Conoce nuestras soluciones <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="image-panel" style={`background-image:url("${image('photo-1466692476868-aef1dfb1e735', 1100)}")`} role="img" aria-label="Paisaje verde con árboles y sendero" data-reveal></div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="section-inner feature-band" data-reveal>
+      <div><p class="eyebrow light-eyebrow"><span></span>Una inversión que florece</p><h2>Que tu espacio verde esté en buenas manos.</h2><p>Hablemos sobre cómo proteger su valor con un plan de atención claro y profesional.</p></div>
+      <a class="button button-light" href="/contacto">Hablemos de tu proyecto ↗</a>
+    </div>
+  </section>
+</BaseLayout>
