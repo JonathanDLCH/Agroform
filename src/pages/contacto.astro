@@ -1,65 +1,10 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import GalleryHero from '../components/GalleryHero.astro';
-const image = (id: string, width = 1900) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=85`;
+import ContentPage from '../components/ContentPage.astro';
+import { getPageContent, getSiteContent } from '../lib/content';
+
+const content = getPageContent('contacto');
+const site = getSiteContent();
+const image = 'https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1900&q=85';
 ---
 
-<BaseLayout title="Contacto" description="Agenda una cita con AgroForm México y cuéntanos qué necesita tu jardín. Contacta a nuestro equipo de jardinería integral.">
-  <GalleryHero
-    image={image('photo-1466692476868-aef1dfb1e735')}
-    imageAlt="Sendero de jardín rodeado de árboles"
-    eyebrow="Hablemos de tu espacio"
-    title="Todo gran jardín<br />empieza con una <em>idea.</em>"
-    description="Cuéntanos qué imaginas, qué necesitas o qué te gustaría mejorar. Estamos para escucharte."
-    index="06"
-  />
-  <section class="section">
-    <div class="section-inner split-layout" style="align-items:start">
-      <div>
-        <p class="eyebrow"><span></span>Conversemos</p>
-        <h2>¿Qué podemos hacer por tu jardín?</h2>
-        <p style="color:var(--muted)">Agenda una cita para platicar con nuestro equipo sobre diagnóstico, mantenimiento o una propuesta integral.</p>
-        <a class="button button-dark" href="https://calendar.app.google/fPdXqhY1ozyjoZtJ8" target="_blank" rel="noreferrer">Agendar cita ↗</a>
-        <div class="contact-card" style="margin-top:30px"><p class="eyebrow"><span></span>Escríbenos</p><h3>Correo de atención</h3><p><a href="mailto:ventas@agroform.com.mx">ventas@agroform.com.mx</a></p></div>
-        <div class="contact-card"><p class="eyebrow"><span></span>Encuéntranos</p><h3>Puebla, México</h3><p>Vicente Guerrero 6177<br />Colonia Patrimonio, C.P. 72450</p></div>
-        <div class="contact-card"><p class="eyebrow"><span></span>Otras áreas</p><p><a href="mailto:capital.humano@agroform.com.mx">Capital humano</a><br /><a href="mailto:contabilidad@agroform.com.mx">Contabilidad</a><br /><a href="mailto:juridico@agroform.com.mx">Jurídico</a><br /><a href="mailto:operaciones@agroform.com.mx">Operaciones</a></p></div>
-      </div>
-      <div>
-        <form class="contact-card form-grid" data-contact-form>
-          <div class="field"><label for="name">Nombre</label><input id="name" name="name" autocomplete="name" required /></div>
-          <div class="field"><label for="email">Correo electrónico</label><input id="email" name="email" type="email" autocomplete="email" required /></div>
-          <div class="field full"><label for="service">¿Qué servicio te interesa?</label>
-            <select id="service" name="service">
-              <option value="Diagnóstico y evaluación">Diagnóstico y evaluación</option>
-              <option value="Asesoría y plan integral">Asesoría y plan integral</option>
-              <option value="Servicio correctivo">Servicio correctivo</option>
-              <option value="Póliza de mantenimiento">Póliza de mantenimiento</option>
-              <option value="Otro">Otro</option>
-            </select>
-          </div>
-          <div class="field full"><label for="message">Cuéntanos un poco más</label><textarea id="message" name="message" required></textarea></div>
-          <label class="consent"><input type="checkbox" name="privacy-consent" required /><span>He leído el <a href="/privacidad">Aviso de Privacidad</a> y autorizo el uso de mis datos para responder esta solicitud.</span></label>
-          <p class="field full" style="margin:0;color:var(--muted);font-size:.76rem">Este formulario prepara un correo en tu aplicación de email; no almacena ni envía tus datos a este sitio.</p>
-          <button type="submit" class="button button-dark">Preparar correo <span aria-hidden="true">↗</span></button>
-        </form>
-      </div>
-    </div>
-  </section>
-  <script>
-    const form = document.querySelector<HTMLFormElement>('[data-contact-form]');
-    form?.addEventListener('submit', (event) => {
-      event.preventDefault();
-      if (!form.reportValidity()) return;
-      const values = new FormData(form);
-      const subject = `Consulta AgroForm: ${values.get('service')}`;
-      const body = [
-        `Nombre: ${values.get('name')}`,
-        `Correo: ${values.get('email')}`,
-        `Servicio: ${values.get('service')}`,
-        '',
-        String(values.get('message')),
-      ].join('\n');
-      window.location.href = `mailto:ventas@agroform.com.mx?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    });
-  </script>
-</BaseLayout>
+<ContentPage content={content} image={image} contact={site.contact} />

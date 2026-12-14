@@ -1,0 +1,105 @@
+header:
+  brandName: AgroForm México
+  logoAlt: AgroForm
+  homeLabel: Inicio
+  skipLabel: Saltar al contenido
+  navAriaLabel: Navegación principal
+  menuOpenLabel: Abrir menú
+  menuCloseLabel: Cerrar menú
+  contactLabel: Hablemos
+  navLinks:
+    - label: Nosotros
+      href: /nosotros
+    - label: Soluciones
+      href: /soluciones
+    - label: Beneficios
+      href: /beneficios
+    - label: Infraestructura
+      href: /infraestructura
+footer:
+  brandName: AgroForm
+  homeLabel: AgroForm, inicio
+  tagline: Espacios verdes que crecen contigo.
+  exploreLabel: Explora
+  contactLabel: Conversemos
+  visitLabel: Visítanos
+  address: |-
+    Vicente Guerrero 6177
+    Col. Patrimonio, C.P. 72450
+    Puebla, México
+  email: ventas@agroform.com.mx
+  calendarLabel: Agenda una cita
+  calendarUrl: https://calendar.app.google/fPdXqhY1ozyjoZtJ8
+  socials:
+    - label: Facebook
+      url: https://www.facebook.com/AgroformMx
+    - label: LinkedIn
+      url: https://www.linkedin.com/company/agroform-m%C3%A9xico
+  exploreLinks:
+    - label: Quiénes somos
+      href: /nosotros
+    - label: Servicios y pólizas
+      href: /soluciones
+    - label: Por qué AgroForm
+      href: /beneficios
+    - label: Nuestro equipo
+      href: /infraestructura
+  legalLinks:
+    - label: Términos
+      href: /terminos
+    - label: Privacidad y cookies
+      href: /privacidad
+    - label: Aviso legal
+      href: /legales
+  copyright: AgroForm México. Todos los derechos reservados.
+cookies:
+  ariaLabel: Preferencias de cookies
+  eyebrow: Tu privacidad importa
+  title: Tú decides tus preferencias
+  description: Este sitio solo utiliza almacenamiento técnico para recordar tus preferencias. No activamos cookies analíticas ni publicitarias.
+  policyLabel: Conoce más sobre privacidad y cookies
+  rejectLabel: Rechazar
+  customizeLabel: Personalizar
+  acceptLabel: Aceptar
+  saveLabel: Guardar preferencias
+  necessaryLabel: Técnicas necesarias (siempre activas)
+  analyticsLabel: Analíticas (actualmente no utilizadas)
+  advertisingLabel: Publicitarias (actualmente no utilizadas)
+contact:
+  eyebrow: Conversemos
+  title: ¿Qué podemos hacer por tu jardín?
+  description: Agenda una cita para platicar con nuestro equipo sobre diagnóstico, mantenimiento o una propuesta integral.
+  emailLabel: Escríbenos
+  calendarLabel: Agendar cita
+  addressLabel: Encuéntranos
+  departmentsLabel: Otras áreas
+  email: ventas@agroform.com.mx
+  calendarUrl: https://calendar.app.google/fPdXqhY1ozyjoZtJ8
+  address: |-
+    Vicente Guerrero 6177
+    Colonia Patrimonio, C.P. 72450
+  city: Puebla, México
+  departments:
+    - label: Capital humano
+      email: capital.humano@agroform.com.mx
+    - label: Contabilidad
+      email: contabilidad@agroform.com.mx
+    - label: Jurídico
+      email: juridico@agroform.com.mx
+    - label: Operaciones
+      email: operaciones@agroform.com.mx
+  form:
+    nameLabel: Nombre
+    emailLabel: Correo electrónico
+    serviceLabel: ¿Qué servicio te interesa?
+    messageLabel: Cuéntanos un poco más
+    consentLabel: He leído y autorizo el uso de mis datos para responder esta solicitud. Consulta el
+    privacyLabel: Aviso de Privacidad
+    formNotice: Este formulario prepara un correo en tu aplicación de email; no almacena ni envía tus datos a este sitio.
+    submitLabel: Preparar correo
+    services:
+      - Diagnóstico y evaluación
+      - Asesoría y plan integral
+      - Servicio correctivo
+      - Póliza de mantenimiento
+      - Otro

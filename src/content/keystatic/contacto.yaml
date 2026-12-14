@@ -1,0 +1,13 @@
+metaTitle: Contacto
+metaDescription: Agenda una cita con AgroForm México y cuéntanos qué necesita tu jardín. Contacta a nuestro equipo de jardinería integral.
+hero:
+  eyebrow: Hablemos de tu espacio
+  title: Todo gran jardín empieza con una idea.
+  description: Cuéntanos qué imaginas, qué necesitas o qué te gustaría mejorar. Estamos para escucharte.
+  imageAlt: Sendero de jardín rodeado de árboles
+  index: '06'
+  galleryCount: '06'
+  buttonLabel: Conversemos de tu espacio
+  scrollLabel: Desliza para descubrir
+sections:
+  - layout: contact

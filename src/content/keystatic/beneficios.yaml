@@ -1,0 +1,54 @@
+metaTitle: Beneficios AgroForm
+metaDescription: 'Conoce los beneficios de elegir AgroForm: experiencia, seguridad, transparencia, tecnología y un plan integral de jardinería.'
+hero:
+  eyebrow: El valor de elegir AgroForm
+  title: Cuidamos tu jardín. Y tu tranquilidad.
+  description: Protegemos el valor de tus espacios verdes con experiencia, formalidad y atención constante.
+  imageAlt: Plantas y follaje en un jardín sereno
+  index: '04'
+  galleryCount: '05'
+  buttonLabel: Conversemos de tu espacio
+  scrollLabel: Desliza para descubrir
+sections:
+  - layout: cards
+    eyebrow: Tu socio estratégico
+    title: Espacios verdes que se disfrutan y se protegen.
+    intro: Un jardín es mucho más que una vista bonita. Es bienestar, funcionalidad y valor. Nuestro trabajo es ayudarte a mantenerlo en su mejor estado.
+    cards:
+      - eyebrow: 01 — Experiencia
+        title: Conocimiento que se nota
+        body: Un equipo capacitado para atender flora, riego, diseño y mantenimiento con criterios técnicos y cuidado diario.
+      - eyebrow: 02 — Formalidad
+        title: Operación responsable
+        body: Procesos de seguridad y cumplimiento que ayudan a reducir riesgos laborales y operativos para nuestros clientes.
+      - eyebrow: 03 — Tecnología
+        title: Avances más visibles
+        body: Herramientas de gestión y reportes para dar seguimiento al trabajo y mantener una comunicación más clara.
+      - eyebrow: 04 — Continuidad
+        title: Un equipo que conoce tu espacio
+        body: La estabilidad del personal y la supervisión constante favorecen relaciones de confianza y un cuidado coherente.
+      - eyebrow: 05 — Plan integral
+        title: Una ruta para mejorar
+        body: Nuestro plan de 9 elementos integra diagnóstico, prioridades y acciones para cuidar tus activos verdes.
+      - eyebrow: 06 — Flexibilidad
+        title: Alcances claros, a tu medida
+        body: Elige entre tres niveles de póliza y definamos juntos la frecuencia, herramientas y atención que necesitas.
+  - layout: split
+    eyebrow: Diferenciadores clave
+    title: El cuidado empieza antes de la primera poda.
+    paragraphs:
+      - Conocer el estado del espacio, planear el trabajo y elegir los recursos adecuados permite que cada acción tenga sentido y que puedas entender cómo evoluciona tu jardín.
+    points:
+      - Plan Integral de Jardinería AgroForm de 9 elementos.
+      - Supervisión y seguimiento adaptados al servicio contratado.
+      - Equipo especializado para tareas cotidianas y trabajos específicos.
+      - Propuestas sostenibles considerando el entorno y la vegetación local.
+    linkLabel: Conoce nuestras soluciones
+    linkHref: /soluciones
+    imageAlt: Paisaje verde con árboles y sendero
+  - layout: cta
+    eyebrow: Una inversión que florece
+    title: Que tu espacio verde esté en buenas manos.
+    intro: Hablemos sobre cómo proteger su valor con un plan de atención claro y profesional.
+    linkLabel: Hablemos de tu proyecto
+    linkHref: /contacto

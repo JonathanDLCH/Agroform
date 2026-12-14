@@ -1,0 +1,123 @@
+metaTitle: Soluciones de jardinería
+metaDescription: Diagnóstico, asesoría, mantenimiento correctivo y pólizas de jardinería integral AgroForm. Encuentra la solución para tus áreas verdes.
+hero:
+  eyebrow: Soluciones integrales
+  title: Tu espacio verde, bien atendido.
+  description: 'Desde una evaluación experta hasta un plan de cuidado continuo: diseñamos la solución que mejor se adapta a ti.'
+  imageAlt: Paisajismo cuidado en un jardín residencial
+  index: '03'
+  galleryCount: '05'
+  buttonLabel: Conversemos de tu espacio
+  scrollLabel: Desliza para descubrir
+sections:
+  - layout: cards
+    eyebrow: Servicios
+    title: Empezamos por escuchar lo que tu espacio necesita.
+    intro: Agenda una visita con nuestro equipo y conversemos sobre el estado de tus áreas verdes y tus objetivos.
+    cards:
+      - eyebrow: 01 — Diagnóstico y evaluación
+        title: Una mirada experta
+        body: Evaluamos la condición de tu jardín, su vegetación y las prácticas de mantenimiento actuales. Recibe observaciones y recomendaciones para tomar decisiones informadas.
+        linkLabel: Agenda un diagnóstico
+        linkHref: /contacto
+      - eyebrow: 02 — Asesoría y expertise
+        title: Un plan con dirección
+        body: Desarrollamos nuestro Plan Integral de Jardinería AgroForm de 9 elementos y entregables específicos según las necesidades de tu proyecto.
+        linkLabel: Conoce el plan
+        linkHref: /contacto
+      - eyebrow: 03 — Servicio correctivo
+        title: Atención a tiempo
+        body: Cuadrillas para poda, escarda, corte y otros trabajos, en intervenciones puntuales o programadas y con la escala que el espacio requiere.
+        linkLabel: Cotiza un servicio
+        linkHref: /contacto
+  - layout: pricing
+    id: polizas
+    eyebrow: Pólizas de servicio continuo
+    title: Una manera de cuidar cada espacio, todo el año.
+    intro: Tres opciones para equilibrar alcance, supervisión y especialización. El precio final se confirma después de conocer la superficie, ubicación y necesidades del proyecto.
+    cards:
+      - eyebrow: Lo esencial
+        title: Básica
+        body: Mantenimiento regular para espacios pequeños y necesidades cotidianas.
+        price: Desde $14,000 MXN / elemento / mes + IVA
+        features:
+          - Corte de césped, limpieza y deshierbe
+          - Control manual de maleza
+          - Riego manual o supervisión del sistema existente
+          - Supervisión técnica mensual
+          - Herramientas e insumos básicos
+          - Reportes físicos de actividades
+        linkLabel: Solicitar propuesta
+        linkHref: /contacto
+      - eyebrow: Recomendado
+        title: Estándar
+        body: Para quienes buscan mantenimiento regular y una atención más especializada.
+        price: Desde $18,000 MXN / elemento / mes + IVA
+        features:
+          - Todo lo incluido en la póliza Básica
+          - Fertilización y control básico de plagas
+          - Poda y formación de arbustos
+          - Diagnóstico de flora trimestral
+          - Supervisión quincenal y reportes digitales
+        linkLabel: Solicitar propuesta
+        linkHref: /contacto
+      - eyebrow: Cuidado integral
+        title: Premium
+        body: Una atención personalizada, frecuente y enfocada en cada detalle.
+        price: Aprox. $25,000 MXN / mes · sujeto a cotización
+        features:
+          - Todo lo incluido en la póliza Estándar
+          - Diseño y mantenimiento estético
+          - Control avanzado de plagas y enfermedades
+          - Monitoreo de riego y cambios de temporada
+          - Supervisión semanal y reportes detallados
+        linkLabel: Solicitar propuesta
+        linkHref: /contacto
+  - layout: comparison
+    eyebrow: Vista comparativa
+    title: El alcance adecuado para tu espacio.
+    tableHeaders:
+      - Servicio
+      - Básica
+      - Estándar
+      - Premium
+    rows:
+      - feature: Mantenimiento básico y control manual de maleza
+        basic: Incluido
+        standard: Incluido
+        premium: Incluido
+      - feature: Riego manual / supervisión de sistema existente
+        basic: Incluido
+        standard: Incluido
+        premium: Incluido
+      - feature: Frecuencia de supervisión
+        basic: Mensual
+        standard: Quincenal
+        premium: Semanal
+      - feature: Fertilización y control básico de plagas
+        basic: No incluido
+        standard: Incluido
+        premium: Incluido
+      - feature: Poda y formación de arbustos
+        basic: No incluido
+        standard: Incluido
+        premium: Incluido
+      - feature: Diagnóstico periódico de la flora
+        basic: No incluido
+        standard: Trimestral
+        premium: Incluido
+      - feature: Diseño estético y control avanzado de plagas
+        basic: No incluido
+        standard: No incluido
+        premium: Incluido
+      - feature: Monitoreo de riego automatizado y cambios de temporada
+        basic: No incluido
+        standard: No incluido
+        premium: Incluido
+      - feature: Reportes
+        basic: Físicos
+        standard: Digitales
+        premium: Detallados
+  - layout: manifesto
+    quote: 'Un jardín excepcional no sucede por casualidad: se construye con conocimiento, constancia y cuidado.'
+    cite: Plan Integral de Jardinería AgroForm

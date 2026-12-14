@@ -1,0 +1,52 @@
+metaTitle: Términos y condiciones
+metaDescription: Información general sobre cotizaciones, alcance, prestación y condiciones de los servicios de jardinería de AgroForm México.
+hero:
+  eyebrow: Información de servicio
+  title: Términos y condiciones.
+  description: Estas condiciones generales no sustituyen el contrato, propuesta aceptada ni condiciones particulares de cada servicio. La revisión jurídica y la incorporación de datos fiscales y comerciales de AgroForm son necesarias antes de usarlo como instrumento contractual.
+  imageAlt: Jardín cuidado con senderos y vegetación
+  index: '08'
+  galleryCount: '09'
+  buttonLabel: Contacta con AgroForm
+  scrollLabel: Desliza para descubrir
+sections:
+  - layout: list
+    eyebrow: '1'
+    title: Cotización y alcance
+    paragraphs:
+      - Cada propuesta se elabora con base en la ubicación, superficie, condición del área, actividades requeridas y frecuencia de servicio. El precio publicado es una referencia comercial y puede cambiar según la evaluación del sitio. El alcance definitivo, insumos, equipo, personal asignado, calendario, impuestos y vigencia deben quedar por escrito en la cotización o contrato aceptado.
+  - layout: list
+    eyebrow: '2'
+    title: Servicios y pólizas
+    paragraphs:
+      - AgroForm ofrece diagnóstico y evaluación, asesoría, intervenciones correctivas y pólizas de mantenimiento. Las inclusiones descritas en el sitio son una guía general; prevalecerán las condiciones de la propuesta formal acordada. Las plantas, sistemas o trabajos no mencionados expresamente en una propuesta no se entienden incluidos.
+  - layout: list
+    eyebrow: '3'
+    title: Acceso y condiciones del sitio
+    paragraphs:
+      - El cliente facilitará el acceso al área y comunicará restricciones, riesgos conocidos, disponibilidad de agua y energía, horarios permitidos y requisitos del inmueble. Cambios de alcance o condiciones imprevistas pueden requerir una reprogramación o ajuste de la propuesta, previa aprobación del cliente.
+  - layout: list
+    eyebrow: '4'
+    title: Seguridad y cuidado ambiental
+    paragraphs:
+      - Los trabajos se realizarán con medidas de prevención adecuadas a la actividad y el sitio. El uso de productos, fertilizantes o controles fitosanitarios dependerá de la necesidad técnica y de las condiciones aplicables; cuando corresponda, se informará al cliente sobre su alcance y manejo.
+  - layout: list
+    eyebrow: '5'
+    title: Agenda, cambios y cancelaciones
+    paragraphs:
+      - Las fechas de atención se acordarán con el cliente y pueden modificarse por condiciones climáticas, seguridad, fuerza mayor o disponibilidad de acceso. Los avisos y plazos de cancelación, así como cualquier cargo aplicable, deberán establecerse en la propuesta o contrato correspondiente.
+  - layout: list
+    eyebrow: '6'
+    title: Precios y pagos
+    paragraphs:
+      - Los montos indicados en la página de soluciones son precios de referencia y se expresan antes de IVA cuando así se señala. La cotización aceptada establecerá moneda, impuestos, calendario y forma de pago. No se realizará un cargo a través de este sitio.
+  - layout: list
+    eyebrow: '7'
+    title: Contacto y reclamaciones
+    paragraphs:
+      - Para preguntas sobre estos términos o un servicio, escribe a ventas@agroform.com.mx. Cualquier mecanismo de atención de quejas, cancelación o garantías se indicará en el contrato de servicio aplicable y conforme a la normativa vigente.
+  - layout: list
+    eyebrow: '8'
+    title: Actualizaciones
+    paragraphs:
+      - 'AgroForm puede actualizar la información de esta página. Fecha de última actualización: [fecha por definir]. Estos términos deben revisarse conforme a la legislación mexicana aplicable y a la Ley Federal de Protección al Consumidor cuando corresponda.'

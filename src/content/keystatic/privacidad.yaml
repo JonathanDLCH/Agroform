@@ -1,0 +1,61 @@
+metaTitle: Aviso de privacidad y cookies
+metaDescription: Consulta el aviso de privacidad de AgroForm México, los derechos ARCO y el uso de cookies y almacenamiento en este sitio.
+hero:
+  eyebrow: Transparencia y confianza
+  title: Aviso de privacidad.
+  description: En AgroForm México valoramos tu confianza y tratamos tus datos personales con responsabilidad. Este aviso describe qué información podemos recibir cuando te comunicas con nosotros y cómo puedes ejercer tus derechos.
+  imageAlt: Jardín sereno con vegetación y luz natural
+  index: '07'
+  galleryCount: '09'
+  buttonLabel: Contacta con AgroForm
+  scrollLabel: Desliza para descubrir
+sections:
+  - layout: list
+    eyebrow: Información importante
+    title: Borrador para validación legal
+    paragraphs:
+      - Antes de publicar este sitio y recabar datos, AgroForm debe confirmar la razón social responsable, domicilio legal, medios de contacto para solicitudes ARCO y los procesos reales de conservación y transferencia. La información pendiente está identificada entre corchetes.
+  - layout: list
+    eyebrow: '1'
+    title: Responsable y domicilio
+    paragraphs:
+      - 'El responsable del tratamiento es [razón social completa por confirmar], operando comercialmente como AgroForm México, con domicilio en Vicente Guerrero 6177, colonia Patrimonio, C.P. 72450, [municipio y estado por confirmar]. Para consultas de privacidad: ventas@agroform.com.mx. Debe confirmarse un canal específico para derechos ARCO antes de la publicación definitiva.'
+  - layout: list
+    eyebrow: '2'
+    title: Datos que podemos recibir
+    paragraphs:
+      - 'Si nos contactas, podemos recibir nombre, correo electrónico, servicio de interés y la información que incluyas voluntariamente en tu mensaje. Este sitio no tiene una base de datos ni envía el formulario a un servidor: el formulario de contacto prepara un correo en la aplicación de email del usuario.'
+  - layout: list
+    eyebrow: '3'
+    title: Finalidades
+    points:
+      - 'Primarias: responder solicitudes, dar seguimiento a cotizaciones, agendar visitas y prestar los servicios que solicites.'
+      - 'Secundarias: enviar información sobre servicios relacionados, únicamente cuando corresponda y con la opción de solicitar que no se use tu información para este fin.'
+  - layout: list
+    eyebrow: '4'
+    title: Derechos ARCO y revocación
+    paragraphs:
+      - Puedes solicitar acceso, rectificación, cancelación u oposición al tratamiento de tus datos, así como revocar el consentimiento cuando resulte aplicable. Envía tu solicitud a ventas@agroform.com.mx con el asunto “Privacidad / derechos ARCO”. AgroForm debe confirmar la identidad del responsable, el procedimiento, los requisitos de acreditación y los plazos aplicables antes de poner este aviso en operación.
+  - layout: list
+    eyebrow: '5'
+    title: Transferencias y conservación
+    paragraphs:
+      - El sitio no transfiere datos desde un formulario a terceros, porque no almacena ni transmite el contenido. Si una relación comercial requiere compartir datos con proveedores o terceros, se informará previamente el destinatario, la finalidad y, cuando sea necesario, se solicitará el consentimiento correspondiente. Los plazos de conservación dependerán de la relación y de las obligaciones aplicables, y deben definirse en los procedimientos internos de AgroForm.
+  - layout: list
+    id: cookies
+    eyebrow: '6'
+    title: Cookies y tecnologías similares
+    paragraphs:
+      - Actualmente este sitio no integra herramientas analíticas ni publicidad de terceros. El aviso de preferencias guarda una elección local en el navegador (localStorage); estrictamente hablando, es almacenamiento local y no una cookie. Los servicios externos enlazados, como Google Calendar o imágenes servidas por Unsplash, pueden aplicar sus propias tecnologías cuando los visitas; consulta sus políticas antes de usarlos.
+    points:
+      - 'Técnicas: necesarias para recordar la preferencia del aviso en este navegador.'
+      - 'Analíticas: actualmente no se utilizan.'
+      - 'Publicitarias: actualmente no se utilizan.'
+      - 'Puedes aceptar o rechazar el almacenamiento de preferencia desde el aviso de este sitio. Como no hay cookies opcionales activas, la opción de personalización no habilita seguimiento analítico ni publicitario. También puedes borrar el almacenamiento local desde la configuración de tu navegador.'
+  - layout: list
+    eyebrow: '7'
+    title: Cambios a este aviso
+    paragraphs:
+      - 'Este aviso puede actualizarse para reflejar cambios legales, operativos o tecnológicos. La versión vigente se publicará en esta página con su fecha de actualización: [fecha por definir por AgroForm].'
+    linkLabel: Consulta también los términos del servicio
+    linkHref: /terminos

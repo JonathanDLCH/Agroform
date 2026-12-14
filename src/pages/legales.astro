@@ -1,35 +1,9 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
+import ContentPage from '../components/ContentPage.astro';
+import { getPageContent } from '../lib/content';
+
+const content = getPageContent('legales');
+const image = 'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1900&q=85';
 ---
 
-<BaseLayout title="Aviso legal" description="Identidad comercial, contacto y aclaraciones legales de AgroForm México.">
-  <section class="section" style="padding-top:160px">
-    <div class="section-inner legal-copy">
-      <p class="eyebrow"><span></span>Información corporativa</p>
-      <h1 style="font-size:clamp(3rem,7vw,6rem)">Aviso <em style="color:#739c36;font-family:var(--serif)">legal.</em></h1>
-      <p class="notice-box"><strong>Datos por confirmar para publicación definitiva:</strong> la información recibida no incluye la razón social, RFC ni teléfono de AgroForm, ni confirma el registro de marca. Se indican los campos pendientes sin inventar datos.</p>
-
-      <h2>Identificación</h2>
-      <ul>
-        <li><strong>Nombre o razón social:</strong> [por confirmar por AgroForm].</li>
-        <li><strong>Nombre comercial:</strong> AgroForm México.</li>
-        <li><strong>RFC:</strong> [por confirmar].</li>
-        <li><strong>Domicilio:</strong> Vicente Guerrero 6177, colonia Patrimonio, C.P. 72450, [municipio y estado por confirmar].</li>
-        <li><strong>Correo:</strong> <a href="mailto:ventas@agroform.com.mx">ventas@agroform.com.mx</a>.</li>
-        <li><strong>Teléfono:</strong> [por confirmar].</li>
-        <li><strong>Sitio:</strong> <a href="https://www.agroform.com.mx">www.agroform.com.mx</a>.</li>
-      </ul>
-
-      <h2>Marcas y propiedad intelectual</h2>
-      <p>AgroForm y sus elementos gráficos se presentan para identificar los servicios de la empresa. La información proporcionada no confirma el estado de registro ante el Instituto Mexicano de la Propiedad Industrial (IMPI); por ello, no se afirma aquí que la marca esté registrada. La razón social responsable debe confirmar el titular y la leyenda correcta antes de publicar cualquier declaración de registro.</p>
-
-      <h2>Contenido del sitio</h2>
-      <p>La información sobre servicios, equipos y precios es orientativa y no constituye una cotización ni una oferta contractual por sí sola. La disponibilidad, el precio final y el alcance se establecerán en una propuesta individual. Los enlaces a servicios externos se facilitan para conveniencia; cada proveedor opera bajo sus propios términos.</p>
-
-      <h2>Compromiso ambiental</h2>
-      <p>AgroForm busca incorporar prácticas responsables, como el uso eficiente del agua, la selección de insumos adecuados y, cuando resulte viable, especies compatibles con la flora y fauna local. Las prácticas concretas se determinarán según las condiciones del sitio y el servicio contratado.</p>
-
-      <p><a class="text-link" href="/privacidad">Aviso de Privacidad ↗</a></p>
-    </div>
-  </section>
-</BaseLayout>
+<ContentPage content={content} image={image} />

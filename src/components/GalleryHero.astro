@@ -6,19 +6,22 @@ interface Props {
   title: string;
   description: string;
   index?: string;
+  galleryCount?: string;
+  buttonLabel: string;
+  scrollLabel: string;
 }
 
-const { image, imageAlt, eyebrow, title, description, index = '01' } = Astro.props;
+const { image, imageAlt, eyebrow, title, description, index = '01', galleryCount = '05', buttonLabel, scrollLabel } = Astro.props;
 ---
 
 <section class="gallery-hero" style={`--hero-image: url("${image}")`} aria-label={imageAlt}>
   <div class="hero-shade"></div>
   <div class="hero-content">
     <p class="eyebrow light-eyebrow"><span></span>{eyebrow}</p>
-    <h1 set:html={title}></h1>
+    <h1>{title}</h1>
     <p class="hero-description">{description}</p>
-    <a href="/contacto" class="button button-light">Conversemos de tu espacio <span aria-hidden="true">↗</span></a>
+    <a href="/contacto" class="button button-light">{buttonLabel} <span aria-hidden="true">↗</span></a>
   </div>
-  <div class="hero-caption"><span>{index} / 05</span><span>{imageAlt}</span></div>
-  <div class="hero-scroll" aria-hidden="true"><span></span> Desliza para descubrir</div>
+  <div class="hero-caption"><span>{index} / {galleryCount}</span><span>{imageAlt}</span></div>
+  <div class="hero-scroll" aria-hidden="true"><span></span> {scrollLabel}</div>
 </section>

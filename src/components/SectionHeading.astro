@@ -10,6 +10,6 @@ const { eyebrow, title, text, centered = false } = Astro.props;
 
 <div class:list={['section-heading', centered && 'centered']} data-reveal>
   <p class="eyebrow"><span></span>{eyebrow}</p>
-  <h2 set:html={title}></h2>
+  <h2>{title}</h2>
   {text && <p class="section-lead">{text}</p>}
 </div>

@@ -1,0 +1,42 @@
+metaTitle: Aviso legal
+metaDescription: Identidad comercial, contacto y aclaraciones legales de AgroForm México.
+hero:
+  eyebrow: Información corporativa
+  title: Aviso legal.
+  description: Datos corporativos, condiciones informativas y compromiso ambiental de AgroForm México.
+  imageAlt: Espacio verde con árboles y vegetación
+  index: '09'
+  galleryCount: '09'
+  buttonLabel: Contacta con AgroForm
+  scrollLabel: Desliza para descubrir
+sections:
+  - layout: list
+    eyebrow: Datos por confirmar para publicación definitiva
+    title: Identificación
+    paragraphs:
+      - La información recibida no incluye la razón social, RFC ni teléfono de AgroForm, ni confirma el registro de marca. Se indican los campos pendientes sin inventar datos.
+    points:
+      - 'Nombre o razón social: [por confirmar por AgroForm].'
+      - 'Nombre comercial: AgroForm México.'
+      - 'RFC: [por confirmar].'
+      - 'Domicilio: Vicente Guerrero 6177, colonia Patrimonio, C.P. 72450, [municipio y estado por confirmar].'
+      - 'Correo: ventas@agroform.com.mx.'
+      - 'Teléfono: [por confirmar].'
+      - 'Sitio: www.agroform.com.mx.'
+  - layout: list
+    eyebrow: Propiedad intelectual
+    title: Marcas y propiedad intelectual
+    paragraphs:
+      - AgroForm y sus elementos gráficos se presentan para identificar los servicios de la empresa. La información proporcionada no confirma el estado de registro ante el Instituto Mexicano de la Propiedad Industrial (IMPI); por ello, no se afirma aquí que la marca esté registrada. La razón social responsable debe confirmar el titular y la leyenda correcta antes de publicar cualquier declaración de registro.
+  - layout: list
+    eyebrow: Información del sitio
+    title: Contenido del sitio
+    paragraphs:
+      - La información sobre servicios, equipos y precios es orientativa y no constituye una cotización ni una oferta contractual por sí sola. La disponibilidad, el precio final y el alcance se establecerán en una propuesta individual. Los enlaces a servicios externos se facilitan para conveniencia; cada proveedor opera bajo sus propios términos.
+  - layout: list
+    eyebrow: Cuidado responsable
+    title: Compromiso ambiental
+    paragraphs:
+      - AgroForm busca incorporar prácticas responsables, como el uso eficiente del agua, la selección de insumos adecuados y, cuando resulte viable, especies compatibles con la flora y fauna local. Las prácticas concretas se determinarán según las condiciones del sitio y el servicio contratado.
+    linkLabel: Aviso de Privacidad
+    linkHref: /privacidad

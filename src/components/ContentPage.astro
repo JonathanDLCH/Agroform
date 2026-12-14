@@ -1,0 +1,185 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GalleryHero from './GalleryHero.astro';
+import SectionHeading from './SectionHeading.astro';
+import type { ContactContent, ContentSection, PageContent } from '../lib/content';
+
+interface Props {
+  content: PageContent;
+  image: string;
+  sectionImage?: string;
+  contact?: ContactContent;
+}
+
+const { content, image, sectionImage = image, contact } = Astro.props;
+const paragraphs = (section: ContentSection) => section.paragraphs ?? [];
+const cards = (section: ContentSection) => section.cards ?? [];
+const points = (section: ContentSection) => section.points ?? [];
+---
+
+<BaseLayout title={content.metaTitle} description={content.metaDescription}>
+  <GalleryHero
+    image={image}
+    imageAlt={content.hero.imageAlt}
+    eyebrow={content.hero.eyebrow}
+    title={content.hero.title}
+    description={content.hero.description}
+    index={content.hero.index}
+    galleryCount={content.hero.galleryCount}
+    buttonLabel={content.hero.buttonLabel}
+    scrollLabel={content.hero.scrollLabel}
+  />
+
+  {content.sections.map((section) => section.layout === 'manifesto' ? (
+    <section class="manifesto" id={section.id || undefined}>
+      <blockquote data-reveal>{section.quote}</blockquote>
+      <cite>{section.cite}</cite>
+    </section>
+  ) : (
+    <section class:list={['section', ['cards', 'pricing', 'comparison'].includes(section.layout) && 'soft-section']} id={section.id || undefined}>
+      <div class="section-inner">
+        {section.layout !== 'contact' && (
+          <SectionHeading
+            eyebrow={section.eyebrow ?? ''}
+            title={section.title ?? ''}
+            text={section.intro}
+            centered={section.layout === 'stats' || section.layout === 'comparison'}
+          />
+        )}
+
+        {section.layout === 'split' && (
+          <div class="split-layout">
+            <div class="split-copy" data-reveal>
+              {paragraphs(section).map((paragraph) => <p>{paragraph}</p>)}
+              {points(section).length > 0 && <ul>{points(section).map((point) => <li>{point}</li>)}</ul>}
+              {section.linkLabel && section.linkHref && <a class="text-link" href={section.linkHref}>{section.linkLabel} <span aria-hidden="true">↗</span></a>}
+            </div>
+            <div class="image-panel" style={`background-image:url("${sectionImage}")`} role="img" aria-label={section.imageAlt ?? content.hero.imageAlt} data-reveal></div>
+          </div>
+        )}
+
+        {(section.layout === 'cards' || section.layout === 'pricing') && (
+          <div class="card-grid">
+            {cards(section).map((card, index) => section.layout === 'pricing' ? (
+              <article class:list={['pricing-card', index === 1 && 'featured']} data-reveal>
+                {card.eyebrow && <span class="pill">{card.eyebrow}</span>}
+                <h3>{card.title}</h3>
+                <p>{card.body}</p>
+                {card.price && <div class="price">{card.price}</div>}
+                {(card.features ?? []).length > 0 && <ul>{card.features?.map((feature) => <li>{feature}</li>)}</ul>}
+                {card.linkLabel && card.linkHref && <a class="button button-dark" href={card.linkHref}>{card.linkLabel} ↗</a>}
+              </article>
+            ) : (
+              <article class="editorial-card" data-reveal>
+                {card.eyebrow && <span class="card-number">{card.eyebrow}</span>}
+                <h3>{card.title}</h3>
+                <p>{card.body}</p>
+                {card.linkLabel && card.linkHref && <a class="text-link" href={card.linkHref}>{card.linkLabel} <span aria-hidden="true">↗</span></a>}
+                {(card.features ?? []).length > 0 && <ul>{card.features?.map((feature) => <li>{feature}</li>)}</ul>}
+              </article>
+            ))}
+          </div>
+        )}
+
+        {section.layout === 'timeline' && (
+          <div class="timeline">
+            {cards(section).map((card, index) => (
+              <article class="timeline-item" data-reveal>
+                <span class="number">{card.eyebrow || String(index + 1).padStart(2, '0')}</span>
+                <div><h3>{card.title}</h3><p>{card.body}</p></div>
+              </article>
+            ))}
+          </div>
+        )}
+
+        {section.layout === 'stats' && (
+          <div class="stat-grid" data-reveal>
+            {(section.stats ?? []).map((stat) => <div class="stat"><strong>{stat.value}</strong><span>{stat.label}</span></div>)}
+          </div>
+        )}
+
+        {section.layout === 'list' && (
+          <div class="split-copy" data-reveal>
+            {paragraphs(section).map((paragraph) => <p>{paragraph}</p>)}
+            {points(section).length > 0 && <ul>{points(section).map((point) => <li>{point}</li>)}</ul>}
+            {section.linkLabel && section.linkHref && <a class="text-link" href={section.linkHref}>{section.linkLabel} <span aria-hidden="true">↗</span></a>}
+          </div>
+        )}
+
+        {section.layout === 'comparison' && (
+          <div class="table-wrap">
+            <table class="comparison">
+              <thead><tr>{(section.tableHeaders ?? []).map((header) => <th>{header}</th>)}</tr></thead>
+              <tbody>
+                {(section.rows ?? []).map((row) => (
+                  <tr><td>{row.feature}</td><td>{row.basic}</td><td>{row.standard}</td><td>{row.premium}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+
+        {section.layout === 'cta' && (
+          <div class="feature-band" data-reveal>
+            <div>
+              {section.eyebrow && <p class="eyebrow light-eyebrow"><span></span>{section.eyebrow}</p>}
+              <h2>{section.title}</h2>
+              {section.intro && <p>{section.intro}</p>}
+              {paragraphs(section).map((paragraph) => <p>{paragraph}</p>)}
+            </div>
+            {section.linkLabel && section.linkHref && <a class="button button-light" href={section.linkHref}>{section.linkLabel} <span aria-hidden="true">↗</span></a>}
+          </div>
+        )}
+
+        {section.layout === 'contact' && contact && (
+          <div class="split-layout" style="align-items:start">
+            <div>
+              <p class="eyebrow"><span></span>{contact.eyebrow}</p>
+              <h2>{contact.title}</h2>
+              <p style="color:var(--muted)">{contact.description}</p>
+              <a class="button button-dark" href={contact.calendarUrl} target="_blank" rel="noreferrer">{contact.calendarLabel} ↗</a>
+              <div class="contact-card" style="margin-top:30px"><p class="eyebrow"><span></span>{contact.emailLabel}</p><p><a href={`mailto:${contact.email}`}>{contact.email}</a></p></div>
+              <div class="contact-card"><p class="eyebrow"><span></span>{contact.addressLabel}</p><h3>{contact.city}</h3><p style="white-space:pre-line">{contact.address}</p></div>
+              <div class="contact-card"><p class="eyebrow"><span></span>{contact.departmentsLabel}</p>
+                {contact.departments.map((department) => <p><a href={`mailto:${department.email}`}>{department.label}</a></p>)}
+              </div>
+            </div>
+            <form class="contact-card form-grid" data-contact-form data-recipient={contact.email}>
+              <div class="field"><label for="name">{contact.form.nameLabel}</label><input id="name" name="name" autocomplete="name" required /></div>
+              <div class="field"><label for="email">{contact.form.emailLabel}</label><input id="email" name="email" type="email" autocomplete="email" required /></div>
+              <div class="field full"><label for="service">{contact.form.serviceLabel}</label>
+                <select id="service" name="service">{contact.form.services.map((service) => <option value={service}>{service}</option>)}</select>
+              </div>
+              <div class="field full"><label for="message">{contact.form.messageLabel}</label><textarea id="message" name="message" required></textarea></div>
+              <label class="consent"><input type="checkbox" name="privacy-consent" required /><span>{contact.form.consentLabel} <a href="/privacidad">{contact.form.privacyLabel}</a>.</span></label>
+              <p class="field full" style="margin:0;color:var(--muted);font-size:.76rem">{contact.form.formNotice}</p>
+              <button type="submit" class="button button-dark">{contact.form.submitLabel} <span aria-hidden="true">↗</span></button>
+            </form>
+          </div>
+        )}
+      </div>
+    </section>
+  ))}
+
+  {content.sections.some((section) => section.layout === 'contact') && (
+    <script>
+      const form = document.querySelector<HTMLFormElement>('[data-contact-form]');
+      form?.addEventListener('submit', (event) => {
+        event.preventDefault();
+        if (!form.reportValidity()) return;
+        const values = new FormData(form);
+        const subject = `Consulta AgroForm: ${values.get('service')}`;
+        const body = [
+          `Nombre: ${values.get('name')}`,
+          `Correo: ${values.get('email')}`,
+          `Servicio: ${values.get('service')}`,
+          '',
+          String(values.get('message')),
+        ].join('\n');
+        const recipient = form.dataset.recipient;
+        if (!recipient) throw new Error('Contact form recipient is missing.');
+        window.location.href = `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      });
+    </script>
+  )}
+</BaseLayout>

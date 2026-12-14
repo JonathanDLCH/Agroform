@@ -1,0 +1,52 @@
+metaTitle: Infraestructura y equipo
+metaDescription: Conoce las herramientas, equipos, tecnología y recursos de seguridad que respaldan los servicios de jardinería integral de AgroForm.
+hero:
+  eyebrow: Recursos para hacerlo bien
+  title: El equipo correcto para cada paisaje.
+  description: Herramientas profesionales, logística y protección para trabajar con eficiencia y cuidado.
+  imageAlt: Herramientas de jardinería listas para trabajar
+  index: '05'
+  galleryCount: '05'
+  buttonLabel: Conversemos de tu espacio
+  scrollLabel: Desliza para descubrir
+sections:
+  - layout: split
+    eyebrow: Infraestructura
+    title: Calidad también significa estar preparados.
+    paragraphs:
+      - Un resultado sostenible comienza con la selección de herramientas, equipos e insumos adecuados. Nuestra infraestructura nos permite atender desde jardines residenciales hasta áreas verdes de mayor escala.
+      - La asignación de equipo depende del tamaño del proyecto, el tipo de vegetación y el alcance contratado. Los recursos específicos se confirman durante la propuesta.
+    imageAlt: Equipo de jardinería preparado para mantenimiento
+  - layout: cards
+    eyebrow: Herramientas y equipamiento
+    title: Una solución práctica para cada tarea.
+    intro: La selección concreta de herramientas se define según el sitio, su escala, el tipo de vegetación y las condiciones de seguridad.
+    cards:
+      - eyebrow: 01 — Herramienta manual
+        title: Precisión y control
+        body: Tijeras de poda, serruchos, palas, rastrillos, azadas, escardillas, cuchillos de injerto y escobas de jardín.
+      - eyebrow: 02 — Equipo motorizado
+        title: Potencia donde hace falta
+        body: Cortadoras de césped, desbrozadoras, sopladoras, pulverizadores, motoazadas, podadoras telescópicas y motosierras.
+      - eyebrow: 03 — Riego y suelo
+        title: Recursos para el crecimiento
+        body: Aspersores, sistemas de riego por goteo, bombas, tanques portátiles, fertilizadoras y distribuidores de compost.
+      - eyebrow: 04 — Apoyo operativo
+        title: Todo en su lugar
+        body: Carretillas, carros de transporte, cajas de herramientas, redes, lonas y mallas de soporte para enredaderas.
+      - eyebrow: 05 — Vehículos
+        title: Logística para cada escala
+        body: Camionetas pickup, camiones ligeros y vehículos utilitarios con remolque, según las necesidades del proyecto.
+      - eyebrow: 06 — Tecnología
+        title: Seguimiento más claro
+        body: Software para planificar servicios y reportear avances; tecnologías adicionales de inspección y monitoreo, sujetas al alcance contratado.
+  - layout: list
+    eyebrow: Seguridad en cada jornada
+    title: Las personas siempre van primero.
+    paragraphs:
+      - El cuidado del espacio también incluye cuidar a quienes lo mantienen. Promovemos el uso de equipo de protección personal y prácticas preventivas según cada tarea.
+    points:
+      - Cascos, lentes y protección auditiva.
+      - Guantes y botas apropiados para la actividad.
+      - Señalización y control del área de trabajo.
+      - Capacitación y supervisión preventiva.

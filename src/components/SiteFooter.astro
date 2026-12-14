@@ -1,34 +1,49 @@
+---
+interface Props {
+  content: {
+    brandName: string;
+    homeLabel: string;
+    tagline: string;
+    exploreLabel: string;
+    contactLabel: string;
+    visitLabel: string;
+    address: string;
+    email: string;
+    calendarLabel: string;
+    calendarUrl: string;
+    socials: readonly { label: string; url: string }[];
+    exploreLinks: readonly { label: string; href: string }[];
+    legalLinks: readonly { label: string; href: string }[];
+    copyright: string;
+  };
+}
+const { content } = Astro.props;
+---
 <footer class="site-footer">
   <div class="footer-main">
     <div class="footer-brand">
-      <a href="/" aria-label="AgroForm, inicio"><img src="/images/agroform-logo.png" alt="AgroForm" width="513" height="99" /></a>
-      <p>Espacios verdes que crecen contigo.</p>
+      <a href="/" aria-label={content.homeLabel}><img src="/images/agroform-logo.png" alt={content.brandName} width="513" height="99" /></a>
+      <p>{content.tagline}</p>
     </div>
     <div class="footer-column">
-      <span class="footer-label">Explora</span>
-      <a href="/nosotros">Quiénes somos</a>
-      <a href="/soluciones">Servicios y pólizas</a>
-      <a href="/beneficios">Por qué AgroForm</a>
-      <a href="/infraestructura">Nuestro equipo</a>
+      <span class="footer-label">{content.exploreLabel}</span>
+      {content.exploreLinks.map((link) => <a href={link.href}>{link.label}</a>)}
     </div>
     <div class="footer-column">
-      <span class="footer-label">Conversemos</span>
-      <a href="mailto:ventas@agroform.com.mx">ventas@agroform.com.mx</a>
-      <a href="https://calendar.app.google/fPdXqhY1ozyjoZtJ8" target="_blank" rel="noreferrer">Agenda una cita ↗</a>
-      <a href="https://www.facebook.com/AgroformMx" target="_blank" rel="noreferrer">Facebook ↗</a>
-      <a href="https://www.linkedin.com/company/agroform-m%C3%A9xico" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      <span class="footer-label">{content.contactLabel}</span>
+      <a href={`mailto:${content.email}`}>{content.email}</a>
+      <a href={content.calendarUrl} target="_blank" rel="noreferrer">{content.calendarLabel} ↗</a>
+      {content.socials.map((social) => <a href={social.url} target="_blank" rel="noreferrer">{social.label} ↗</a>)}
     </div>
     <div class="footer-column">
-      <span class="footer-label">Visítanos</span>
-      <p>Vicente Guerrero 6177<br />Col. Patrimonio, C.P. 72450<br />Puebla, México</p>
+      <span class="footer-label">{content.visitLabel}</span>
+      <p style="white-space:pre-line">{content.address}</p>
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© {new Date().getFullYear()} AgroForm México. Todos los derechos reservados.</span>
+    <span>© {new Date().getFullYear()} {content.copyright}</span>
     <div class="legal-links">
-      <a href="/terminos">Términos</a>
-      <a href="/privacidad">Privacidad y cookies</a>
-      <a href="/legales">Aviso legal</a>
+      {content.legalLinks.map((link) => <a href={link.href}>{link.label}</a>)}
     </div>
   </div>
 </footer>

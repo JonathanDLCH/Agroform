@@ -1,0 +1,59 @@
+metaTitle: Nosotros
+metaDescription: Conoce la historia, misión, visión y valores de AgroForm México, especialistas en jardinería integral desde 2017.
+hero:
+  eyebrow: Quiénes somos
+  title: Cuidar la tierra es cuidar el futuro.
+  description: Un equipo que reúne vocación, experiencia y tecnología para crear espacios verdes llenos de vida.
+  imageAlt: Jardín al amanecer con luz entre el follaje
+  index: '02'
+  galleryCount: '05'
+  buttonLabel: Conversemos de tu espacio
+  scrollLabel: Desliza para descubrir
+sections:
+  - layout: split
+    eyebrow: AgroForm México
+    title: Una relación de cuidado que crece contigo.
+    paragraphs:
+      - Desde 2017, transformamos y mantenemos jardines, parques y áreas verdes para que sean más armónicos, funcionales y sostenibles.
+      - Nuestra experiencia combina formación profesional, equipos especializados y seguimiento cercano a cada proyecto.
+      - 'Más que un proveedor, queremos ser un socio estratégico: escuchamos, proponemos y cuidamos tus espacios como activos valiosos.'
+    imageAlt: Vegetación saludable en un espacio lleno de luz
+  - layout: cards
+    eyebrow: Nuestro propósito
+    title: Cuidar hoy, para que mañana florezca.
+    cards:
+      - eyebrow: 01 — Misión
+        title: Crear espacios que hacen bien
+        body: Crear y mantener jardines, parques y espacios verdes armónicos, sostenibles y seguros con soluciones integrales de calidad, personal capacitado y equipo especializado.
+      - eyebrow: 02 — Visión
+        title: Un referente para 2030
+        body: Ser una empresa líder en México, reconocida por su innovación, integridad, compromiso y calidad, integrando sostenibilidad y estética en cada proyecto.
+      - eyebrow: 03 — Valores
+        title: Crecer con principios
+        body: Innovación para mejorar; integridad para generar confianza; compromiso con cada cliente y la naturaleza; calidad en cada detalle.
+  - layout: timeline
+    eyebrow: Nuestra forma de trabajar
+    title: El cuidado está en cada detalle.
+    intro: Un servicio integral se construye con buenas personas, herramientas adecuadas y decisiones responsables.
+    cards:
+      - eyebrow: '01'
+        title: Equipo capacitado
+        body: Profesionales y operadores formados continuamente, con supervisión cercana y atención a su bienestar y estabilidad.
+      - eyebrow: '02'
+        title: Gestión transparente
+        body: Planificación y seguimiento de tareas para compartir avances y atender cada espacio con mayor claridad.
+      - eyebrow: '03'
+        title: Recursos adecuados
+        body: Equipamiento especializado y logística para atender proyectos de diferentes tamaños y necesidades.
+      - eyebrow: '04'
+        title: Decisiones sostenibles
+        body: Priorizamos insumos responsables, riego eficiente y, cuando es viable, vegetación nativa adecuada al entorno.
+      - eyebrow: '05'
+        title: Atención personalizada
+        body: Diseñamos soluciones en diálogo con tus expectativas, prioridades y posibilidades reales.
+      - eyebrow: '06'
+        title: Seguridad en cada visita
+        body: Promovemos prevención, capacitación, equipo de protección y cuidado de las áreas intervenidas.
+  - layout: manifesto
+    quote: La calidad de su vida está determinada por la calidad de sus relaciones. La calidad de su negocio —o área verde— no es diferente.
+    cite: Harvey Mackay

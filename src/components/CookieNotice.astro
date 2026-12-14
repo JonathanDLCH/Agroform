@@ -1,20 +1,39 @@
-<aside class="cookie-notice" data-cookie-notice hidden aria-label="Preferencias de cookies">
+---
+interface Props {
+  content: {
+    ariaLabel: string;
+    eyebrow: string;
+    title: string;
+    description: string;
+    policyLabel: string;
+    rejectLabel: string;
+    customizeLabel: string;
+    acceptLabel: string;
+    saveLabel: string;
+    necessaryLabel: string;
+    analyticsLabel: string;
+    advertisingLabel: string;
+  };
+}
+const { content } = Astro.props;
+---
+<aside class="cookie-notice" data-cookie-notice hidden aria-label={content.ariaLabel}>
   <div>
-    <p class="eyebrow">Tu privacidad importa</p>
-    <h2>Tú decides tus preferencias</h2>
-    <p>Este sitio solo utiliza almacenamiento técnico para recordar tus preferencias. No activamos cookies analíticas ni publicitarias.</p>
-    <a href="/privacidad#cookies">Conoce más sobre privacidad y cookies</a>
+    <p class="eyebrow">{content.eyebrow}</p>
+    <h2>{content.title}</h2>
+    <p>{content.description}</p>
+    <a href="/privacidad#cookies">{content.policyLabel}</a>
     <div class="cookie-settings" data-cookie-settings hidden>
-      <label><input type="checkbox" checked disabled /> Técnicas necesarias (siempre activas)</label>
-      <label><input type="checkbox" data-analytics /> Analíticas (actualmente no utilizadas)</label>
-      <label><input type="checkbox" data-advertising /> Publicitarias (actualmente no utilizadas)</label>
+      <label><input type="checkbox" checked disabled /> {content.necessaryLabel}</label>
+      <label><input type="checkbox" data-analytics /> {content.analyticsLabel}</label>
+      <label><input type="checkbox" data-advertising /> {content.advertisingLabel}</label>
     </div>
   </div>
   <div class="cookie-actions">
-    <button type="button" class="button button-small button-outline" data-cookie-reject>Rechazar</button>
-    <button type="button" class="button button-small button-outline" data-cookie-customize>Personalizar</button>
-    <button type="button" class="button button-small button-dark" data-cookie-accept>Aceptar</button>
-    <button type="button" class="button button-small button-dark" data-cookie-save hidden>Guardar preferencias</button>
+    <button type="button" class="button button-small button-outline" data-cookie-reject>{content.rejectLabel}</button>
+    <button type="button" class="button button-small button-outline" data-cookie-customize>{content.customizeLabel}</button>
+    <button type="button" class="button button-small button-dark" data-cookie-accept>{content.acceptLabel}</button>
+    <button type="button" class="button button-small button-dark" data-cookie-save hidden>{content.saveLabel}</button>
   </div>
 </aside>
 

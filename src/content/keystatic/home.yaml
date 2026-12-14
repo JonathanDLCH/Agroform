@@ -1,0 +1,63 @@
+metaTitle: Jardinería integral y paisajismo
+metaDescription: Diseñamos, cuidamos y mantenemos espacios verdes con experiencia, tecnología y vocación ambiental. Conoce AgroForm México.
+hero:
+  eyebrow: AgroForm México · Jardinería integral
+  title: Hacemos crecer lo que importa.
+  description: Cuidamos tus áreas verdes con experiencia, innovación y una mirada integral al paisaje.
+  imageAlt: Luz de la mañana entre árboles y vegetación
+  index: '01'
+  galleryCount: '05'
+  buttonLabel: Conversemos de tu espacio
+  scrollLabel: Desliza para descubrir
+sections:
+  - layout: split
+    eyebrow: Mucho más que jardinería
+    title: Un paisaje cuidado cambia todo.
+    intro: Desde 2017, ayudamos a transformar y mantener jardines, parques y espacios verdes.
+    paragraphs:
+      - Combinamos personal capacitado, supervisión constante y herramientas especializadas para proteger el valor de cada espacio.
+    imageAlt: Manos expertas cuidando plantas de jardín
+    linkLabel: Conoce nuestra historia
+    linkHref: /nosotros
+  - layout: cards
+    eyebrow: Soluciones a tu medida
+    title: Cada espacio tiene su propio ritmo.
+    intro: Te acompañamos desde el diagnóstico inicial hasta el cuidado constante, con servicios pensados para tus prioridades y posibilidades.
+    cards:
+      - eyebrow: 01 — Diagnóstico
+        title: Entendemos tu espacio
+        body: Evaluación técnica del estado de tus áreas verdes y recomendaciones claras para atenderlas.
+        linkLabel: Explorar servicio
+        linkHref: /soluciones#diagnostico
+      - eyebrow: 02 — Atención
+        title: Mejoras con propósito
+        body: Cuadrillas para poda, corte, limpieza, escarda y trabajos correctivos programados.
+        linkLabel: Explorar servicio
+        linkHref: /soluciones#correctivos
+      - eyebrow: 03 — Continuidad
+        title: Cuidado que perdura
+        body: Tres pólizas flexibles para acompañar el mantenimiento cotidiano o especializado.
+        linkLabel: Comparar pólizas
+        linkHref: /soluciones#polizas
+  - layout: stats
+    eyebrow: La diferencia AgroForm
+    title: Naturaleza y tecnología, trabajando juntas.
+    intro: Una metodología integral y un equipo atento convierten el mantenimiento en una inversión que puedes cuidar con confianza.
+    stats:
+      - value: '2017'
+        label: El año en que comenzamos a crecer
+      - value: '9'
+        label: Elementos en nuestro plan integral de jardinería
+      - value: '3'
+        label: Niveles de póliza para distintas necesidades
+      - value: 360°
+        label: Una mirada completa a tus espacios verdes
+  - layout: manifesto
+    quote: Hacemos que la naturaleza y la tecnología trabajen juntas para superar tus expectativas.
+    cite: La esencia de AgroForm
+  - layout: cta
+    eyebrow: Tu próximo espacio empieza aquí
+    title: Hagamos algo verde.
+    intro: Cuéntanos qué necesita tu jardín. Nuestro equipo te ayudará a encontrar la mejor forma de cuidarlo.
+    linkLabel: Agenda una conversación
+    linkHref: /contacto

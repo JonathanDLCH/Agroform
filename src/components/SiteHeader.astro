@@ -1,24 +1,31 @@
 ---
-const links = [
-  { href: '/nosotros', label: 'Nosotros' },
-  { href: '/soluciones', label: 'Soluciones' },
-  { href: '/beneficios', label: 'Beneficios' },
-  { href: '/infraestructura', label: 'Infraestructura' },
-];
+interface Props {
+  content: {
+    brandName: string;
+    logoAlt: string;
+    homeLabel: string;
+    menuOpenLabel: string;
+    menuCloseLabel: string;
+    contactLabel: string;
+    navAriaLabel: string;
+    navLinks: readonly { href: string; label: string }[];
+  };
+}
+const { content } = Astro.props;
 const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
 const lightHeader = ['/privacidad', '/terminos', '/legales'].includes(currentPath);
 ---
 
 <header class:list={['site-header', lightHeader && 'header-light']}>
   <div class="header-inner">
-    <a class="brand" href="/" aria-label="AgroForm México, inicio">
-      <img src="/images/agroform-logo.png" alt="AgroForm" width="513" height="99" />
+    <a class="brand" href="/" aria-label={`${content.homeLabel} ${content.brandName}`}>
+      <img src="/images/agroform-logo.png" alt={content.logoAlt} width="513" height="99" />
     </a>
-    <button class="menu-button" type="button" aria-expanded="false" aria-label="Abrir menú" data-menu-button>
+    <button class="menu-button" type="button" aria-expanded="false" aria-label={content.menuOpenLabel} data-menu-button data-open-label={content.menuOpenLabel} data-close-label={content.menuCloseLabel}>
       <span></span><span></span>
     </button>
-    <nav class="main-nav" aria-label="Navegación principal" data-navigation>
-      {links.map((link) => (
+    <nav class="main-nav" aria-label={content.navAriaLabel} data-navigation>
+      {content.navLinks.map((link) => (
         <a
           href={link.href}
           class:list={['nav-link', currentPath === link.href ? 'active' : '']}
@@ -27,7 +34,7 @@ const lightHeader = ['/privacidad', '/terminos', '/legales'].includes(currentPat
           {link.label}
         </a>
       ))}
-      <a class="button button-small button-dark nav-cta" href="/contacto">Hablemos <span aria-hidden="true">↗</span></a>
+      <a class="button button-small button-dark nav-cta" href="/contacto">{content.contactLabel} <span aria-hidden="true">↗</span></a>
     </nav>
   </div>
 </header>
