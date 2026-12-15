@@ -1,6 +1,6 @@
 # AgroForm México
 
-Sitio de presentación y captación de clientes de AgroForm, construido con Astro y generado como sitio estático.
+Sitio de presentación y captación de clientes de AgroForm, construido con Astro y publicado en Cloudflare Workers. Las páginas de contenido se prerenderizan y Keystatic Cloud usa las rutas de servidor del Worker.
 
 ## Desarrollo
 
@@ -11,15 +11,27 @@ npm install
 npm run dev
 ```
 
+## Keystatic Cloud
+
+El panel editorial está disponible en `/keystatic` y se conecta al proyecto
+`agroform/agroform`. Inicia sesión con una cuenta autorizada para editar las
+páginas y publica los cambios desde Keystatic Cloud. El esquema editorial está
+definido en `keystatic.config.ts`; las páginas públicas actuales todavía
+mantienen su contenido en los archivos Astro.
+
+La integración añade rutas dinámicas de administración y API, servidas por el
+adaptador de Astro para Cloudflare Workers.
+
 ## Validación y publicación
 
 ```sh
 npm run check
 npm run build
-npm run preview
+cf build
+cf dev
 ```
 
-El contenido compilado queda en `dist/`. Puede publicarse en cualquier servicio compatible con sitios estáticos o desplegarse desde GitHub con el proveedor de hosting elegido.
+Para publicar, configura el Worker en Cloudflare y ejecuta `cf deploy`. `npm run deploy` ejecuta el mismo comando.
 
 ## Antes de publicar
 
