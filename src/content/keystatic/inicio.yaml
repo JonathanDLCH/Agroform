@@ -61,7 +61,7 @@ sections:
           Evaluación técnica del estado de tus áreas verdes y recomendaciones
           claras para atenderlas.
         features: []
-        linkLabel: Explorar servicio
+        linkLabel: Exploración inicial
         linkHref: /soluciones#diagnostico
       - eyebrow: 02 — Atención
         title: Mejoras con propósito
