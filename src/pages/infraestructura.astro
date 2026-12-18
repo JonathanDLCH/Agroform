@@ -1,52 +1,21 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import GalleryHero from '../components/GalleryHero.astro';
-import SectionHeading from '../components/SectionHeading.astro';
-const image = (id: string, width = 1900) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=85`;
+import CmsSections from '../components/CmsSections.astro';
+import { readPage } from '../content/reader';
+
+const page = await readPage('infraestructura');
 ---
 
-<BaseLayout title="Infraestructura y equipo" description="Conoce las herramientas, equipos, tecnología y recursos de seguridad que respaldan los servicios de jardinería integral de AgroForm.">
+<BaseLayout title={page.metaTitle} description={page.metaDescription}>
   <GalleryHero
-    image={image('photo-1599685315640-ef2e9c2bbf7c')}
-    imageAlt="Herramientas de jardinería listas para trabajar"
-    eyebrow="Recursos para hacerlo bien"
-    title="El equipo correcto<br />para cada <em>paisaje.</em>"
-    description="Herramientas profesionales, logística y protección para trabajar con eficiencia y cuidado."
-    index="05"
+    image={page.heroImage}
+    imageAlt={page.heroImageAlt}
+    eyebrow={page.heroEyebrow}
+    title={page.heroTitle}
+    titleEmphasis={page.heroEmphasis}
+    description={page.heroDescription}
+    index={page.heroIndex}
   />
-  <section class="section">
-    <div class="section-inner split-layout">
-      <div class="split-copy" data-reveal>
-        <p class="eyebrow"><span></span>Infraestructura</p>
-        <h2>Calidad también significa estar <em>preparados.</em></h2>
-        <p>Un resultado sostenible comienza con la selección de herramientas, equipos e insumos adecuados. Nuestra infraestructura nos permite atender desde jardines residenciales hasta áreas verdes de mayor escala.</p>
-        <p>La asignación de equipo depende del tamaño del proyecto, el tipo de vegetación y el alcance contratado. Los recursos específicos se confirman durante la propuesta.</p>
-      </div>
-      <div class="image-panel" style={`background-image:url("${image('photo-1599685315640-ef2e9c2bbf7c', 1100)}")`} role="img" aria-label="Equipo de jardinería preparado para mantenimiento" data-reveal></div>
-    </div>
-  </section>
-  <section class="section soft-section">
-    <div class="section-inner">
-      <SectionHeading eyebrow="Herramientas y equipamiento" title="Una solución práctica para cada <em>tarea.</em>" text="La selección concreta de herramientas se define según el sitio, su escala, el tipo de vegetación y las condiciones de seguridad." />
-      <div class="card-grid">
-        <article class="editorial-card" data-reveal><span class="card-number">01 — Herramienta manual</span><h3>Precisión y control</h3><p>Tijeras de poda, serruchos, palas, rastrillos, azadas, escardillas, cuchillos de injerto y escobas de jardín.</p></article>
-        <article class="editorial-card" data-reveal><span class="card-number">02 — Equipo motorizado</span><h3>Potencia donde hace falta</h3><p>Cortadoras de césped, desbrozadoras, sopladoras, pulverizadores, motoazadas, podadoras telescópicas y motosierras.</p></article>
-        <article class="editorial-card" data-reveal><span class="card-number">03 — Riego y suelo</span><h3>Recursos para el crecimiento</h3><p>Aspersores, sistemas de riego por goteo, bombas, tanques portátiles, fertilizadoras y distribuidores de compost.</p></article>
-        <article class="editorial-card" data-reveal><span class="card-number">04 — Apoyo operativo</span><h3>Todo en su lugar</h3><p>Carretillas, carros de transporte, cajas de herramientas, redes, lonas y mallas de soporte para enredaderas.</p></article>
-        <article class="editorial-card" data-reveal><span class="card-number">05 — Vehículos</span><h3>Logística para cada escala</h3><p>Camionetas pickup, camiones ligeros y vehículos utilitarios con remolque, según las necesidades del proyecto.</p></article>
-        <article class="editorial-card" data-reveal><span class="card-number">06 — Tecnología</span><h3>Seguimiento más claro</h3><p>Software para planificar servicios y reportear avances; tecnologías adicionales de inspección y monitoreo, sujetas al alcance contratado.</p></article>
-      </div>
-    </div>
-  </section>
-  <section class="section">
-    <div class="section-inner split-layout">
-      <div class="image-panel" style={`background-image:url("${image('photo-1518531933037-91b2f5f229cc', 1100)}")`} role="img" aria-label="Personal trabajando entre árboles y vegetación" data-reveal></div>
-      <div class="split-copy" data-reveal>
-        <p class="eyebrow"><span></span>Seguridad en cada jornada</p>
-        <h2>Las personas siempre van <em>primero.</em></h2>
-        <p>El cuidado del espacio también incluye cuidar a quienes lo mantienen. Promovemos el uso de equipo de protección personal y prácticas preventivas según cada tarea.</p>
-        <ul><li>Cascos, lentes y protección auditiva.</li><li>Guantes y botas apropiados para la actividad.</li><li>Señalización y control del área de trabajo.</li><li>Capacitación y supervisión preventiva.</li></ul>
-      </div>
-    </div>
-  </section>
+  <CmsSections sections={page.sections} />
 </BaseLayout>

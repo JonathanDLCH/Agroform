@@ -6,5 +6,5 @@ import cloudflare from '@astrojs/cloudflare';
 export default defineConfig({
   site: 'https://www.agroform.com.mx',
   integrations: [react(), keystatic()],
-  adapter: cloudflare({ imageService: 'compile' }),
+  adapter: cloudflare({ imageService: 'compile', prerenderEnvironment: 'node' }),
 });

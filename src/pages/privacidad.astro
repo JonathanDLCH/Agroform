@@ -1,46 +1,17 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import CmsSections from '../components/CmsSections.astro';
+import { readPage } from '../content/reader';
+
+const page = await readPage('privacidad');
 ---
 
-<BaseLayout title="Aviso de privacidad y cookies" description="Consulta el aviso de privacidad de AgroForm México, los derechos ARCO y el uso de cookies y almacenamiento en este sitio.">
+<BaseLayout title={page.metaTitle} description={page.metaDescription}>
   <section class="section" style="padding-top:160px">
     <div class="section-inner legal-copy">
-      <p class="eyebrow"><span></span>Transparencia y confianza</p>
-      <h1 style="font-size:clamp(3rem,7vw,6rem)">Aviso de <em style="color:#739c36;font-family:var(--serif)">privacidad.</em></h1>
-      <p>En AgroForm México valoramos tu confianza y tratamos tus datos personales con responsabilidad. Este aviso describe qué información podemos recibir cuando te comunicas con nosotros y cómo puedes ejercer tus derechos.</p>
-      <p class="notice-box"><strong>Borrador para validación legal:</strong> antes de publicar este sitio y recabar datos, AgroForm debe confirmar la razón social responsable, domicilio legal, medios de contacto para solicitudes ARCO y los procesos reales de conservación y transferencia. La información pendiente está identificada entre corchetes.</p>
-
-      <h2>1. Responsable y domicilio</h2>
-      <p>El responsable del tratamiento es <strong>[razón social completa por confirmar], operando comercialmente como AgroForm México</strong>, con domicilio en Vicente Guerrero 6177, colonia Patrimonio, C.P. 72450, [municipio y estado por confirmar]. Para consultas de privacidad: <a href="mailto:ventas@agroform.com.mx">ventas@agroform.com.mx</a>. Debe confirmarse un canal específico para derechos ARCO antes de la publicación definitiva.</p>
-
-      <h2>2. Datos que podemos recibir</h2>
-      <p>Si nos contactas, podemos recibir nombre, correo electrónico, servicio de interés y la información que incluyas voluntariamente en tu mensaje. Este sitio no tiene una base de datos ni envía el formulario a un servidor: el formulario de contacto prepara un correo en la aplicación de email del usuario.</p>
-
-      <h2>3. Finalidades</h2>
-      <ul>
-        <li><strong>Primarias:</strong> responder solicitudes, dar seguimiento a cotizaciones, agendar visitas y prestar los servicios que solicites.</li>
-        <li><strong>Secundarias:</strong> enviar información sobre servicios relacionados, únicamente cuando corresponda y con la opción de solicitar que no se use tu información para este fin.</li>
-      </ul>
-
-      <h2>4. Derechos ARCO y revocación</h2>
-      <p>Puedes solicitar acceso, rectificación, cancelación u oposición al tratamiento de tus datos, así como revocar el consentimiento cuando resulte aplicable. Envía tu solicitud a <a href="mailto:ventas@agroform.com.mx">ventas@agroform.com.mx</a> con el asunto “Privacidad / derechos ARCO”. AgroForm debe confirmar la identidad del responsable, el procedimiento, los requisitos de acreditación y los plazos aplicables antes de poner este aviso en operación.</p>
-
-      <h2>5. Transferencias y conservación</h2>
-      <p>El sitio no transfiere datos desde un formulario a terceros, porque no almacena ni transmite el contenido. Si una relación comercial requiere compartir datos con proveedores o terceros, se informará previamente el destinatario, la finalidad y, cuando sea necesario, se solicitará el consentimiento correspondiente. Los plazos de conservación dependerán de la relación y de las obligaciones aplicables, y deben definirse en los procedimientos internos de AgroForm.</p>
-
-      <h2 id="cookies">6. Cookies y tecnologías similares</h2>
-      <p>Actualmente este sitio no integra herramientas analíticas ni publicidad de terceros. El aviso de preferencias guarda una elección local en el navegador (localStorage); estrictamente hablando, es almacenamiento local y no una cookie. Los servicios externos enlazados, como Google Calendar o imágenes servidas por Unsplash, pueden aplicar sus propias tecnologías cuando los visitas; consulta sus políticas antes de usarlos.</p>
-      <h3>Preferencias</h3>
-      <ul>
-        <li><strong>Técnicas:</strong> necesarias para recordar la preferencia del aviso en este navegador.</li>
-        <li><strong>Analíticas:</strong> actualmente no se utilizan.</li>
-        <li><strong>Publicitarias:</strong> actualmente no se utilizan.</li>
-      </ul>
-      <p>Puedes aceptar o rechazar el almacenamiento de preferencia desde el aviso de este sitio. Como no hay cookies opcionales activas, la opción de personalización no habilita seguimiento analítico ni publicitario. También puedes borrar el almacenamiento local desde la configuración de tu navegador.</p>
-
-      <h2>7. Cambios a este aviso</h2>
-      <p>Este aviso puede actualizarse para reflejar cambios legales, operativos o tecnológicos. La versión vigente se publicará en esta página con su fecha de actualización: <strong>[fecha por definir por AgroForm]</strong>.</p>
-      <p><a class="text-link" href="/terminos">Consulta también los términos del servicio ↗</a></p>
+      <p class="eyebrow"><span></span>{page.heroEyebrow}</p>
+      <h1 style="font-size:clamp(3rem,7vw,6rem)">{page.heroTitle}</h1>
+      <CmsSections sections={page.sections} />
     </div>
   </section>
 </BaseLayout>

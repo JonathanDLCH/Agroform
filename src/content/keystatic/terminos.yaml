@@ -1,0 +1,173 @@
+metaTitle: Términos y condiciones
+metaDescription: Información general sobre cotizaciones, alcance, prestación y condiciones de los servicios de jardinería de AgroForm México.
+heroEyebrow: Información de servicio
+heroTitle: Términos y condiciones
+heroEmphasis: ''
+heroDescription: ''
+heroImage: ''
+heroImageAlt: ''
+heroIndex: ''
+contactForm:
+  nameLabel: Nombre
+  emailLabel: Correo electrónico
+  serviceLabel: Servicio de interés
+  services: []
+  messageLabel: Cuéntanos un poco más
+  consentText: He leído el Aviso de Privacidad y autorizo el uso de mis datos para responder esta solicitud.
+  privacyLabel: Aviso de Privacidad
+  notice: Este formulario prepara un correo en tu aplicación de email; no almacena ni envía tus datos a este sitio.
+  submitLabel: Preparar correo
+contactDetails:
+  eyebrow: ''
+  title: ''
+  description: ''
+  calendarUrl: ''
+  email: ''
+  addressTitle: ''
+  address: ''
+  departments: []
+sections:
+  - layout: legal
+    eyebrow: ''
+    title: ''
+    description: 'Documento informativo: estas condiciones generales no sustituyen el contrato, propuesta aceptada ni condiciones particulares de cada servicio. La revisión jurídica y la incorporación de datos fiscales y comerciales de AgroForm son necesarias antes de usarlo como instrumento contractual.'
+    paragraphs: []
+    image: ''
+    imageAlt: ''
+    cards: []
+    stats: []
+    items: []
+    points: []
+    rows: []
+    quote: ''
+    cite: ''
+    buttonLabel: ''
+    buttonHref: ''
+  - layout: legal
+    eyebrow: ''
+    title: 1. Cotización y alcance
+    description: Cada propuesta se elabora con base en la ubicación, superficie, condición del área, actividades requeridas y frecuencia de servicio. El precio publicado es una referencia comercial y puede cambiar según la evaluación del sitio. El alcance definitivo, insumos, equipo, personal asignado, calendario, impuestos y vigencia deben quedar por escrito en la cotización o contrato aceptado.
+    paragraphs: []
+    image: ''
+    imageAlt: ''
+    cards: []
+    stats: []
+    items: []
+    points: []
+    rows: []
+    quote: ''
+    cite: ''
+    buttonLabel: ''
+    buttonHref: ''
+  - layout: legal
+    eyebrow: ''
+    title: 2. Servicios y pólizas
+    description: AgroForm ofrece diagnóstico y evaluación, asesoría, intervenciones correctivas y pólizas de mantenimiento. Las inclusiones descritas en el sitio son una guía general; prevalecerán las condiciones de la propuesta formal acordada. Las plantas, sistemas o trabajos no mencionados expresamente en una propuesta no se entienden incluidos.
+    paragraphs: []
+    image: ''
+    imageAlt: ''
+    cards: []
+    stats: []
+    items: []
+    points: []
+    rows: []
+    quote: ''
+    cite: ''
+    buttonLabel: ''
+    buttonHref: ''
+  - layout: legal
+    eyebrow: ''
+    title: 3. Acceso y condiciones del sitio
+    description: El cliente facilitará el acceso al área y comunicará restricciones, riesgos conocidos, disponibilidad de agua y energía, horarios permitidos y requisitos del inmueble. Cambios de alcance o condiciones imprevistas pueden requerir una reprogramación o ajuste de la propuesta, previa aprobación del cliente.
+    paragraphs: []
+    image: ''
+    imageAlt: ''
+    cards: []
+    stats: []
+    items: []
+    points: []
+    rows: []
+    quote: ''
+    cite: ''
+    buttonLabel: ''
+    buttonHref: ''
+  - layout: legal
+    eyebrow: ''
+    title: 4. Seguridad y cuidado ambiental
+    description: Los trabajos se realizarán con medidas de prevención adecuadas a la actividad y el sitio. El uso de productos, fertilizantes o controles fitosanitarios dependerá de la necesidad técnica y de las condiciones aplicables; cuando corresponda, se informará al cliente sobre su alcance y manejo.
+    paragraphs: []
+    image: ''
+    imageAlt: ''
+    cards: []
+    stats: []
+    items: []
+    points: []
+    rows: []
+    quote: ''
+    cite: ''
+    buttonLabel: ''
+    buttonHref: ''
+  - layout: legal
+    eyebrow: ''
+    title: 5. Agenda, cambios y cancelaciones
+    description: Las fechas de atención se acordarán con el cliente y pueden modificarse por condiciones climáticas, seguridad, fuerza mayor o disponibilidad de acceso. Los avisos y plazos de cancelación, así como cualquier cargo aplicable, deberán establecerse en la propuesta o contrato correspondiente.
+    paragraphs: []
+    image: ''
+    imageAlt: ''
+    cards: []
+    stats: []
+    items: []
+    points: []
+    rows: []
+    quote: ''
+    cite: ''
+    buttonLabel: ''
+    buttonHref: ''
+  - layout: legal
+    eyebrow: ''
+    title: 6. Precios y pagos
+    description: Los montos indicados en la página de soluciones son precios de referencia y se expresan antes de IVA cuando así se señala. La cotización aceptada establecerá moneda, impuestos, calendario y forma de pago. No se realizará un cargo a través de este sitio.
+    paragraphs: []
+    image: ''
+    imageAlt: ''
+    cards: []
+    stats: []
+    items: []
+    points: []
+    rows: []
+    quote: ''
+    cite: ''
+    buttonLabel: ''
+    buttonHref: ''
+  - layout: legal
+    eyebrow: ''
+    title: 7. Contacto y reclamaciones
+    description: Para preguntas sobre estos términos o un servicio, escribe a ventas@agroform.com.mx. Cualquier mecanismo de atención de quejas, cancelación o garantías se indicará en el contrato de servicio aplicable y conforme a la normativa vigente.
+    paragraphs: []
+    image: ''
+    imageAlt: ''
+    cards: []
+    stats: []
+    items: []
+    points: []
+    rows: []
+    quote: ''
+    cite: ''
+    buttonLabel: ''
+    buttonHref: ''
+  - layout: legal
+    eyebrow: ''
+    title: 8. Actualizaciones
+    description: 'AgroForm puede actualizar la información de esta página. Fecha de última actualización: [fecha por definir]. Estos términos deben revisarse conforme a la legislación mexicana aplicable y a la Ley Federal de Protección al Consumidor cuando corresponda.'
+    paragraphs: []
+    image: ''
+    imageAlt: ''
+    cards: []
+    stats: []
+    items: []
+    points: []
+    rows: []
+    quote: ''
+    cite: ''
+    buttonLabel: ''
+    buttonHref: ''

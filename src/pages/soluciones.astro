@@ -1,75 +1,21 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import GalleryHero from '../components/GalleryHero.astro';
-import SectionHeading from '../components/SectionHeading.astro';
-const image = (id: string, width = 1900) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=85`;
+import CmsSections from '../components/CmsSections.astro';
+import { readPage } from '../content/reader';
+
+const page = await readPage('soluciones');
 ---
 
-<BaseLayout title="Soluciones de jardinería" description="Diagnóstico, asesoría, mantenimiento correctivo y pólizas de jardinería integral AgroForm. Encuentra la solución para tus áreas verdes.">
+<BaseLayout title={page.metaTitle} description={page.metaDescription}>
   <GalleryHero
-    image={image('photo-1558904541-efa843a96f01')}
-    imageAlt="Paisajismo cuidado en un jardín residencial"
-    eyebrow="Soluciones integrales"
-    title="Tu espacio verde,<br /><em>bien atendido.</em>"
-    description="Desde una evaluación experta hasta un plan de cuidado continuo: diseñamos la solución que mejor se adapta a ti."
-    index="03"
+    image={page.heroImage}
+    imageAlt={page.heroImageAlt}
+    eyebrow={page.heroEyebrow}
+    title={page.heroTitle}
+    titleEmphasis={page.heroEmphasis}
+    description={page.heroDescription}
+    index={page.heroIndex}
   />
-  <section class="section">
-    <div class="section-inner">
-      <SectionHeading eyebrow="Servicios" title="Empezamos por escuchar lo que tu espacio <em>necesita.</em>" text="Agenda una visita con nuestro equipo y conversemos sobre el estado de tus áreas verdes y tus objetivos." />
-      <div class="card-grid">
-        <article class="editorial-card" id="diagnostico" data-reveal><span class="card-number">01 — Diagnóstico y evaluación</span><h3>Una mirada experta</h3><p>Evaluamos la condición de tu jardín, su vegetación y las prácticas de mantenimiento actuales. Recibe observaciones y recomendaciones para tomar decisiones informadas.</p><a class="text-link" href="/contacto">Agenda un diagnóstico ↗</a></article>
-        <article class="editorial-card" id="asesoria" data-reveal><span class="card-number">02 — Asesoría y expertise</span><h3>Un plan con dirección</h3><p>Desarrollamos nuestro Plan Integral de Jardinería AgroForm de 9 elementos y entregables específicos según las necesidades de tu proyecto.</p><a class="text-link" href="/contacto">Conoce el plan ↗</a></article>
-        <article class="editorial-card" id="correctivos" data-reveal><span class="card-number">03 — Servicio correctivo</span><h3>Atención a tiempo</h3><p>Cuadrillas para poda, escarda, corte y otros trabajos, en intervenciones puntuales o programadas y con la escala que el espacio requiere.</p><a class="text-link" href="/contacto">Cotiza un servicio ↗</a></article>
-      </div>
-    </div>
-  </section>
-  <section class="section soft-section" id="polizas">
-    <div class="section-inner">
-      <SectionHeading eyebrow="Pólizas de servicio continuo" title="Una manera de cuidar cada espacio, <em>todo el año.</em>" text="Tres opciones para equilibrar alcance, supervisión y especialización. El precio final se confirma después de conocer la superficie, ubicación y necesidades del proyecto." />
-      <div class="card-grid">
-        <article class="pricing-card" data-reveal>
-          <span class="pill">Lo esencial</span><h3>Básica</h3><p>Mantenimiento regular para espacios pequeños y necesidades cotidianas.</p>
-          <div class="price">Desde $14,000 <small>MXN / elemento / mes + IVA</small></div>
-          <ul><li>Corte de césped, limpieza y deshierbe</li><li>Riego manual o supervisión del sistema existente</li><li>Supervisión técnica mensual</li><li>Herramientas e insumos básicos</li><li>Reportes físicos de actividades</li></ul>
-          <a class="button button-dark" href="/contacto">Solicitar propuesta ↗</a>
-        </article>
-        <article class="pricing-card featured" data-reveal>
-          <span class="pill">Equilibrio y estética</span><h3>Estándar</h3><p>Para quienes buscan mantenimiento regular y una atención más especializada.</p>
-          <div class="price">Desde $18,000 <small>MXN / elemento / mes + IVA</small></div>
-          <ul><li>Todo lo incluido en la póliza Básica</li><li>Fertilización y control básico de plagas</li><li>Poda y formación de arbustos</li><li>Diagnóstico de flora trimestral</li><li>Supervisión quincenal y reportes digitales</li></ul>
-          <a class="button button-dark" href="/contacto">Solicitar propuesta ↗</a>
-        </article>
-        <article class="pricing-card" data-reveal>
-          <span class="pill">Cuidado integral</span><h3>Premium</h3><p>Una atención personalizada, frecuente y enfocada en cada detalle.</p>
-          <div class="price">Aprox. $25,000 <small>MXN / mes · sujeto a cotización</small></div>
-          <ul><li>Todo lo incluido en la póliza Estándar</li><li>Diseño y mantenimiento estético</li><li>Control avanzado de plagas y enfermedades</li><li>Monitoreo de riego y cambios de temporada</li><li>Supervisión semanal y reportes detallados</li></ul>
-          <a class="button button-dark" href="/contacto">Solicitar propuesta ↗</a>
-        </article>
-      </div>
-      <p class="small-note" style="margin-top:24px;color:var(--muted);font-size:.8rem">Precios de referencia sujetos a alcance, ubicación, condiciones del sitio y términos comerciales. La propuesta confirmará inclusiones, consumibles, coberturas y periodicidad aplicables. La póliza Premium requiere cotización personalizada.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="section-inner">
-      <SectionHeading eyebrow="Vista comparativa" title="El alcance adecuado para tu <em>espacio.</em>" />
-      <div class="table-wrap">
-        <table class="comparison">
-          <thead><tr><th>Servicio</th><th>Básica</th><th>Estándar</th><th>Premium</th></tr></thead>
-          <tbody>
-            <tr><td>Mantenimiento básico y control manual de maleza</td><td class="check">Incluido</td><td class="check">Incluido</td><td class="check">Incluido</td></tr>
-            <tr><td>Riego manual / supervisión de sistema existente</td><td class="check">Incluido</td><td class="check">Incluido</td><td class="check">Incluido</td></tr>
-            <tr><td>Frecuencia de supervisión</td><td>Mensual</td><td>Quincenal</td><td>Semanal</td></tr>
-            <tr><td>Fertilización y control básico de plagas</td><td class="nope">No incluido</td><td class="check">Incluido</td><td class="check">Incluido</td></tr>
-            <tr><td>Poda y formación de arbustos</td><td class="nope">No incluido</td><td class="check">Incluido</td><td class="check">Incluido</td></tr>
-            <tr><td>Diagnóstico periódico de la flora</td><td class="nope">No incluido</td><td>Trimestral</td><td class="check">Incluido</td></tr>
-            <tr><td>Diseño estético y control avanzado de plagas</td><td class="nope">No incluido</td><td class="nope">No incluido</td><td class="check">Incluido</td></tr>
-            <tr><td>Monitoreo de riego automatizado y cambios de temporada</td><td class="nope">No incluido</td><td class="nope">No incluido</td><td class="check">Incluido</td></tr>
-            <tr><td>Reportes</td><td>Físicos</td><td>Digitales</td><td>Detallados</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-  <section class="manifesto"><blockquote data-reveal>Un jardín excepcional no sucede por casualidad: se construye con conocimiento, constancia y cuidado.</blockquote><cite>Plan Integral de Jardinería AgroForm</cite></section>
+  <CmsSections sections={page.sections} />
 </BaseLayout>

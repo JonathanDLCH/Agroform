@@ -1,0 +1,116 @@
+metaTitle: Aviso legal
+metaDescription: Identidad comercial, contacto y aclaraciones legales de AgroForm México.
+heroEyebrow: Información corporativa
+heroTitle: Aviso legal
+heroEmphasis: ''
+heroDescription: ''
+heroImage: ''
+heroImageAlt: ''
+heroIndex: ''
+contactForm:
+  nameLabel: Nombre
+  emailLabel: Correo electrónico
+  serviceLabel: Servicio de interés
+  services: []
+  messageLabel: Cuéntanos un poco más
+  consentText: He leído el Aviso de Privacidad y autorizo el uso de mis datos para responder esta solicitud.
+  privacyLabel: Aviso de Privacidad
+  notice: Este formulario prepara un correo en tu aplicación de email; no almacena ni envía tus datos a este sitio.
+  submitLabel: Preparar correo
+contactDetails:
+  eyebrow: ''
+  title: ''
+  description: ''
+  calendarUrl: ''
+  email: ''
+  addressTitle: ''
+  address: ''
+  departments: []
+sections:
+  - layout: legal
+    eyebrow: ''
+    title: ''
+    description: 'Datos por confirmar para publicación definitiva: la información recibida no incluye la razón social, RFC ni teléfono de AgroForm, ni confirma el registro de marca. Se indican los campos pendientes sin inventar datos.'
+    paragraphs: []
+    image: ''
+    imageAlt: ''
+    cards: []
+    stats: []
+    items: []
+    points: []
+    rows: []
+    quote: ''
+    cite: ''
+    buttonLabel: ''
+    buttonHref: ''
+  - layout: legal
+    eyebrow: ''
+    title: Identificación
+    description: ''
+    paragraphs: []
+    image: ''
+    imageAlt: ''
+    cards: []
+    stats: []
+    items: []
+    points:
+      - 'Nombre o razón social: [por confirmar por AgroForm].'
+      - 'Nombre comercial: AgroForm México.'
+      - 'RFC: [por confirmar].'
+      - 'Domicilio: Vicente Guerrero 6177, colonia Patrimonio, C.P. 72450, [municipio y estado por confirmar].'
+      - 'Correo: ventas@agroform.com.mx.'
+      - 'Teléfono: [por confirmar].'
+      - 'Sitio: www.agroform.com.mx.'
+    rows: []
+    quote: ''
+    cite: ''
+    buttonLabel: ''
+    buttonHref: ''
+  - layout: legal
+    eyebrow: ''
+    title: Marcas y propiedad intelectual
+    description: AgroForm y sus elementos gráficos se presentan para identificar los servicios de la empresa. La información proporcionada no confirma el estado de registro ante el Instituto Mexicano de la Propiedad Industrial (IMPI); por ello, no se afirma aquí que la marca esté registrada. La razón social responsable debe confirmar el titular y la leyenda correcta antes de publicar cualquier declaración de registro.
+    paragraphs: []
+    image: ''
+    imageAlt: ''
+    cards: []
+    stats: []
+    items: []
+    points: []
+    rows: []
+    quote: ''
+    cite: ''
+    buttonLabel: ''
+    buttonHref: ''
+  - layout: legal
+    eyebrow: ''
+    title: Contenido del sitio
+    description: La información sobre servicios, equipos y precios es orientativa y no constituye una cotización ni una oferta contractual por sí sola. La disponibilidad, el precio final y el alcance se establecerán en una propuesta individual. Los enlaces a servicios externos se facilitan para conveniencia; cada proveedor opera bajo sus propios términos.
+    paragraphs: []
+    image: ''
+    imageAlt: ''
+    cards: []
+    stats: []
+    items: []
+    points: []
+    rows: []
+    quote: ''
+    cite: ''
+    buttonLabel: ''
+    buttonHref: ''
+  - layout: legal
+    eyebrow: ''
+    title: Compromiso ambiental
+    description: AgroForm busca incorporar prácticas responsables, como el uso eficiente del agua, la selección de insumos adecuados y, cuando resulte viable, especies compatibles con la flora y fauna local. Las prácticas concretas se determinarán según las condiciones del sitio y el servicio contratado.
+    paragraphs: []
+    image: ''
+    imageAlt: ''
+    cards: []
+    stats: []
+    items: []
+    points: []
+    rows: []
+    quote: ''
+    cite: ''
+    buttonLabel: ''
+    buttonHref: ''

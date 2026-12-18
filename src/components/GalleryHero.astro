@@ -4,18 +4,19 @@ interface Props {
   imageAlt: string;
   eyebrow: string;
   title: string;
+  titleEmphasis?: string;
   description: string;
   index?: string;
 }
 
-const { image, imageAlt, eyebrow, title, description, index = '01' } = Astro.props;
+const { image, imageAlt, eyebrow, title, titleEmphasis, description, index = '01' } = Astro.props;
 ---
 
 <section class="gallery-hero" style={`--hero-image: url("${image}")`} aria-label={imageAlt}>
   <div class="hero-shade"></div>
   <div class="hero-content">
     <p class="eyebrow light-eyebrow"><span></span>{eyebrow}</p>
-    <h1 set:html={title}></h1>
+    <h1>{title}{titleEmphasis && <><br /><em>{titleEmphasis}</em></>}</h1>
     <p class="hero-description">{description}</p>
     <a href="/contacto" class="button button-light">Conversemos de tu espacio <span aria-hidden="true">↗</span></a>
   </div>

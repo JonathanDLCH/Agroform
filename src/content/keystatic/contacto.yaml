@@ -1,1 +1,44 @@
-{}
+metaTitle: Contacto
+metaDescription: Agenda una cita con AgroForm México y cuéntanos qué necesita tu jardín. Contacta a nuestro equipo de jardinería integral.
+heroEyebrow: Hablemos de tu espacio
+heroTitle: Todo gran jardín
+heroEmphasis: empieza con una idea.
+heroDescription: Cuéntanos qué imaginas, qué necesitas o qué te gustaría mejorar. Estamos para escucharte.
+heroImage: https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1900&q=85
+heroImageAlt: Sendero de jardín rodeado de árboles
+heroIndex: '06'
+contactDetails:
+  eyebrow: Conversemos
+  title: ¿Qué podemos hacer por tu jardín?
+  description: Agenda una cita para platicar con nuestro equipo sobre diagnóstico, mantenimiento o una propuesta integral.
+  calendarUrl: https://calendar.app.google/fPdXqhY1ozyjoZtJ8
+  email: ventas@agroform.com.mx
+  addressTitle: Puebla, México
+  address: |-
+    Vicente Guerrero 6177
+    Colonia Patrimonio, C.P. 72450
+  departments:
+    - label: Capital humano
+      email: capital.humano@agroform.com.mx
+    - label: Contabilidad
+      email: contabilidad@agroform.com.mx
+    - label: Jurídico
+      email: juridico@agroform.com.mx
+    - label: Operaciones
+      email: operaciones@agroform.com.mx
+contactForm:
+  nameLabel: Nombre
+  emailLabel: Correo electrónico
+  serviceLabel: ¿Qué servicio te interesa?
+  services:
+    - Diagnóstico y evaluación
+    - Asesoría y plan integral
+    - Servicio correctivo
+    - Póliza de mantenimiento
+    - Otro
+  messageLabel: Cuéntanos un poco más
+  consentText: He leído el
+  privacyLabel: Aviso de Privacidad
+  notice: Este formulario prepara un correo en tu aplicación de email; no almacena ni envía tus datos a este sitio.
+  submitLabel: Preparar correo
+sections: []

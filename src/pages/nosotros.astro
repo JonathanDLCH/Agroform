@@ -1,52 +1,21 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import GalleryHero from '../components/GalleryHero.astro';
-import SectionHeading from '../components/SectionHeading.astro';
-const image = (id: string, width = 1900) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=85`;
+import CmsSections from '../components/CmsSections.astro';
+import { readPage } from '../content/reader';
+
+const page = await readPage('nosotros');
 ---
 
-<BaseLayout title="Nosotros" description="Conoce la historia, misión, visión y valores de AgroForm México, especialistas en jardinería integral desde 2017.">
+<BaseLayout title={page.metaTitle} description={page.metaDescription}>
   <GalleryHero
-    image={image('photo-1470252649378-9c29740c9fa8')}
-    imageAlt="Jardín al amanecer con luz entre el follaje"
-    eyebrow="Quiénes somos"
-    title="Cuidar la tierra<br />es cuidar <em>el futuro.</em>"
-    description="Un equipo que reúne vocación, experiencia y tecnología para crear espacios verdes llenos de vida."
-    index="02"
+    image={page.heroImage}
+    imageAlt={page.heroImageAlt}
+    eyebrow={page.heroEyebrow}
+    title={page.heroTitle}
+    titleEmphasis={page.heroEmphasis}
+    description={page.heroDescription}
+    index={page.heroIndex}
   />
-  <section class="section">
-    <div class="section-inner split-layout">
-      <div class="split-copy" data-reveal>
-        <p class="eyebrow"><span></span>AgroForm México</p>
-        <h2>Una relación de cuidado que crece <em>contigo.</em></h2>
-        <p>Desde 2017, transformamos y mantenemos jardines, parques y áreas verdes para que sean más armónicos, funcionales y sostenibles. Nuestra experiencia combina formación profesional, equipos especializados y seguimiento cercano a cada proyecto.</p>
-        <p>Más que un proveedor, queremos ser un socio estratégico: escuchamos, proponemos y cuidamos tus espacios como activos valiosos.</p>
-      </div>
-      <div class="image-panel" style={`background-image:url("${image('photo-1497250681960-ef046c08a56e', 1100)}")`} role="img" aria-label="Vegetación saludable en un espacio lleno de luz" data-reveal></div>
-    </div>
-  </section>
-  <section class="section soft-section">
-    <div class="section-inner">
-      <SectionHeading eyebrow="Nuestro propósito" title="Cuidar hoy, para que mañana <em>florezca.</em>" centered />
-      <div class="card-grid">
-        <article class="editorial-card" data-reveal><span class="card-number">01 — Misión</span><h3>Crear espacios que hacen bien</h3><p>Crear y mantener jardines, parques y espacios verdes armónicos, sostenibles y seguros con soluciones integrales de calidad, personal capacitado y equipo especializado.</p></article>
-        <article class="editorial-card" data-reveal><span class="card-number">02 — Visión</span><h3>Un referente para 2030</h3><p>Ser una empresa líder en México, reconocida por su innovación, integridad, compromiso y calidad, integrando sostenibilidad y estética en cada proyecto.</p></article>
-        <article class="editorial-card" data-reveal><span class="card-number">03 — Valores</span><h3>Crecer con principios</h3><p>Innovación para mejorar; integridad para generar confianza; compromiso con cada cliente y la naturaleza; calidad en cada detalle.</p></article>
-      </div>
-    </div>
-  </section>
-  <section class="section">
-    <div class="section-inner">
-      <SectionHeading eyebrow="Nuestra forma de trabajar" title="El cuidado está en cada <em>detalle.</em>" text="Un servicio integral se construye con buenas personas, herramientas adecuadas y decisiones responsables." />
-      <div class="timeline">
-        <article class="timeline-item" data-reveal><span class="number">01</span><div><h3>Equipo capacitado</h3><p>Profesionales y operadores formados continuamente, con supervisión cercana y atención a su bienestar y estabilidad.</p></div></article>
-        <article class="timeline-item" data-reveal><span class="number">02</span><div><h3>Gestión transparente</h3><p>Planificación y seguimiento de tareas para compartir avances y atender cada espacio con mayor claridad.</p></div></article>
-        <article class="timeline-item" data-reveal><span class="number">03</span><div><h3>Recursos adecuados</h3><p>Equipamiento especializado y logística para atender proyectos de diferentes tamaños y necesidades.</p></div></article>
-        <article class="timeline-item" data-reveal><span class="number">04</span><div><h3>Decisiones sostenibles</h3><p>Priorizamos insumos responsables, riego eficiente y, cuando es viable, vegetación nativa adecuada al entorno.</p></div></article>
-        <article class="timeline-item" data-reveal><span class="number">05</span><div><h3>Atención personalizada</h3><p>Diseñamos soluciones en diálogo con tus expectativas, prioridades y posibilidades reales.</p></div></article>
-        <article class="timeline-item" data-reveal><span class="number">06</span><div><h3>Seguridad en cada visita</h3><p>Promovemos prevención, capacitación, equipo de protección y cuidado de las áreas intervenidas.</p></div></article>
-      </div>
-    </div>
-  </section>
-  <section class="manifesto"><blockquote data-reveal>“La calidad de su vida está determinada por la calidad de sus relaciones. La calidad de su negocio —o área verde— no es diferente.”</blockquote><cite>Harvey Mackay</cite></section>
+  <CmsSections sections={page.sections} />
 </BaseLayout>

@@ -1,1 +1,127 @@
-{}
+metaTitle: Nosotros
+metaDescription: Conoce la historia, misión, visión y valores de AgroForm México, especialistas en jardinería integral desde 2017.
+heroEyebrow: Quiénes somos
+heroTitle: Cuidar la tierra
+heroEmphasis: es cuidar el futuro.
+heroDescription: Un equipo que reúne vocación, experiencia y tecnología para crear espacios verdes llenos de vida.
+heroImage: https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1900&q=85
+heroImageAlt: Jardín al amanecer con luz entre el follaje
+heroIndex: '02'
+contactForm:
+  nameLabel: Nombre
+  emailLabel: Correo electrónico
+  serviceLabel: Servicio de interés
+  services: []
+  messageLabel: Cuéntanos un poco más
+  consentText: He leído el Aviso de Privacidad y autorizo el uso de mis datos para responder esta solicitud.
+  privacyLabel: Aviso de Privacidad
+  notice: Este formulario prepara un correo en tu aplicación de email; no almacena ni envía tus datos a este sitio.
+  submitLabel: Preparar correo
+contactDetails:
+  eyebrow: ''
+  title: ''
+  description: ''
+  calendarUrl: ''
+  email: ''
+  addressTitle: ''
+  address: ''
+  departments: []
+sections:
+  - layout: intro
+    eyebrow: AgroForm México
+    title: Una relación de cuidado que crece contigo.
+    description: Desde 2017, transformamos y mantenemos jardines, parques y áreas verdes para que sean más armónicos, funcionales y sostenibles. Nuestra experiencia combina formación profesional, equipos especializados y seguimiento cercano a cada proyecto.
+    paragraphs:
+      - "Más que un proveedor, queremos ser un socio estratégico: escuchamos, proponemos y cuidamos tus espacios como activos valiosos."
+    image: https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1100&q=85
+    imageAlt: Vegetación saludable en un espacio lleno de luz
+    cards: []
+    stats: []
+    items: []
+    points: []
+    rows: []
+    quote: ''
+    cite: ''
+    buttonLabel: ''
+    buttonHref: ''
+  - layout: cards
+    eyebrow: Nuestro propósito
+    title: Cuidar hoy, para que mañana florezca.
+    description: ''
+    paragraphs: []
+    image: ''
+    imageAlt: ''
+    cards:
+      - eyebrow: 01 — Misión
+        title: Crear espacios que hacen bien
+        body: Crear y mantener jardines, parques y espacios verdes armónicos, sostenibles y seguros con soluciones integrales de calidad, personal capacitado y equipo especializado.
+        price: ''
+        features: []
+        linkLabel: ''
+        linkHref: ''
+      - eyebrow: 02 — Visión
+        title: Un referente para 2030
+        body: Ser una empresa líder en México, reconocida por su innovación, integridad, compromiso y calidad, integrando sostenibilidad y estética en cada proyecto.
+        price: ''
+        features: []
+        linkLabel: ''
+        linkHref: ''
+      - eyebrow: 03 — Valores
+        title: Crecer con principios
+        body: Innovación para mejorar; integridad para generar confianza; compromiso con cada cliente y la naturaleza; calidad en cada detalle.
+        price: ''
+        features: []
+        linkLabel: ''
+        linkHref: ''
+    stats: []
+    items: []
+    points: []
+    rows: []
+    quote: ''
+    cite: ''
+    buttonLabel: ''
+    buttonHref: ''
+  - layout: timeline
+    eyebrow: Nuestra forma de trabajar
+    title: El cuidado está en cada detalle.
+    description: Un servicio integral se construye con buenas personas, herramientas adecuadas y decisiones responsables.
+    paragraphs: []
+    image: ''
+    imageAlt: ''
+    cards: []
+    stats: []
+    items:
+      - title: Equipo capacitado
+        body: Profesionales y operadores formados continuamente, con supervisión cercana y atención a su bienestar y estabilidad.
+      - title: Gestión transparente
+        body: Planificación y seguimiento de tareas para compartir avances y atender cada espacio con mayor claridad.
+      - title: Recursos adecuados
+        body: Equipamiento especializado y logística para atender proyectos de diferentes tamaños y necesidades.
+      - title: Decisiones sostenibles
+        body: Priorizamos insumos responsables, riego eficiente y, cuando es viable, vegetación nativa adecuada al entorno.
+      - title: Atención personalizada
+        body: Diseñamos soluciones en diálogo con tus expectativas, prioridades y posibilidades reales.
+      - title: Seguridad en cada visita
+        body: Promovemos prevención, capacitación, equipo de protección y cuidado de las áreas intervenidas.
+    points: []
+    rows: []
+    quote: ''
+    cite: ''
+    buttonLabel: ''
+    buttonHref: ''
+  - layout: manifesto
+    eyebrow: ''
+    title: ''
+    description: ''
+    paragraphs: []
+    image: ''
+    imageAlt: ''
+    cards: []
+    stats: []
+    items: []
+    points: []
+    rows: []
+    quote: La calidad de su vida está determinada por la calidad de sus relaciones. La calidad de su negocio —o área verde— no es diferente.
+    cite: Harvey Mackay
+    buttonLabel: ''
+    buttonHref: ''
