@@ -1,10 +1,15 @@
 metaTitle: Beneficios AgroForm
-metaDescription: "Conoce los beneficios de elegir AgroForm: experiencia, seguridad, transparencia, tecnología y un plan integral de jardinería."
+metaDescription: >-
+  Conoce los beneficios de elegir AgroForm: experiencia, seguridad,
+  transparencia, tecnología y un plan integral de jardinería.
 heroEyebrow: El valor de elegir AgroForm
 heroTitle: Cuidamos tu jardín.
 heroEmphasis: Y tu tranquilidad.
-heroDescription: Protegemos el valor de tus espacios verdes con experiencia, formalidad y atención constante.
-heroImage: https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1900&q=85
+heroDescription: >-
+  Protegemos el valor de tus espacios verdes con experiencia, formalidad y
+  atención constante.
+heroImage: >-
+  https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1900&q=85
 heroImageAlt: Plantas y follaje en un jardín sereno
 heroIndex: '04'
 contactForm:
@@ -13,84 +18,75 @@ contactForm:
   serviceLabel: Servicio de interés
   services: []
   messageLabel: Cuéntanos un poco más
-  consentText: He leído el Aviso de Privacidad y autorizo el uso de mis datos para responder esta solicitud.
+  consentText: >-
+    He leído el Aviso de Privacidad y autorizo el uso de mis datos para
+    responder esta solicitud.
   privacyLabel: Aviso de Privacidad
-  notice: Este formulario prepara un correo en tu aplicación de email; no almacena ni envía tus datos a este sitio.
+  notice: >-
+    Este formulario prepara un correo en tu aplicación de email; no almacena ni
+    envía tus datos a este sitio.
   submitLabel: Preparar correo
 contactDetails:
-  eyebrow: ''
-  title: ''
-  description: ''
-  calendarUrl: ''
-  email: ''
-  addressTitle: ''
-  address: ''
   departments: []
 sections:
   - layout: cards
     eyebrow: Tu socio estratégico
     title: Espacios verdes que se disfrutan y se protegen.
-    description: Un jardín es mucho más que una vista bonita. Es bienestar, funcionalidad y valor. Nuestro trabajo es ayudarte a mantenerlo en su mejor estado.
+    description: >-
+      Un jardín es mucho más que una vista bonita. Es bienestar, funcionalidad y
+      valor. Nuestro trabajo es ayudarte a mantenerlo en su mejor estado.
     paragraphs: []
-    image: ''
-    imageAlt: ''
     cards:
       - eyebrow: 01 — Experiencia
-        title: Conocimiento que se nota
-        body: Un equipo capacitado para atender flora, riego, diseño y mantenimiento con criterios técnicos y cuidado diario.
-        price: ''
+        title: Experiencia que se nota
+        body: >-
+          Un equipo capacitado para atender flora, riego, diseño y mantenimiento
+          con criterios técnicos y cuidado diario.
         features: []
-        linkLabel: ''
-        linkHref: ''
       - eyebrow: 02 — Formalidad
         title: Operación responsable
-        body: Procesos de seguridad y cumplimiento que ayudan a reducir riesgos laborales y operativos para nuestros clientes.
-        price: ''
+        body: >-
+          Procesos de seguridad y cumplimiento que ayudan a reducir riesgos
+          laborales y operativos para nuestros clientes.
         features: []
-        linkLabel: ''
-        linkHref: ''
       - eyebrow: 03 — Tecnología
         title: Avances más visibles
-        body: Herramientas de gestión y reportes para dar seguimiento al trabajo y mantener una comunicación más clara.
-        price: ''
+        body: >-
+          Herramientas de gestión y reportes para dar seguimiento al trabajo y
+          mantener una comunicación más clara.
         features: []
-        linkLabel: ''
-        linkHref: ''
       - eyebrow: 04 — Continuidad
         title: Un equipo que conoce tu espacio
-        body: La estabilidad del personal y la supervisión constante favorecen relaciones de confianza y un cuidado coherente.
-        price: ''
+        body: >-
+          La estabilidad del personal y la supervisión constante favorecen
+          relaciones de confianza y un cuidado coherente.
         features: []
-        linkLabel: ''
-        linkHref: ''
       - eyebrow: 05 — Plan integral
         title: Una ruta para mejorar
-        body: Nuestro plan de 9 elementos integra diagnóstico, prioridades y acciones para cuidar tus activos verdes.
-        price: ''
+        body: >-
+          Nuestro plan de 9 elementos integra diagnóstico, prioridades y
+          acciones para cuidar tus activos verdes.
         features: []
-        linkLabel: ''
-        linkHref: ''
       - eyebrow: 06 — Flexibilidad
         title: Alcances claros, a tu medida
-        body: Elige entre tres niveles de póliza y definamos juntos la frecuencia, herramientas y atención que necesitas.
-        price: ''
+        body: >-
+          Elige entre tres niveles de póliza y definamos juntos la frecuencia,
+          herramientas y atención que necesitas.
         features: []
-        linkLabel: ''
-        linkHref: ''
     stats: []
     items: []
     points: []
     rows: []
-    quote: ''
-    cite: ''
-    buttonLabel: ''
-    buttonHref: ''
   - layout: list
     eyebrow: Diferenciadores clave
     title: El cuidado empieza antes de la primera poda.
-    description: Conocer el estado del espacio, planear el trabajo y elegir los recursos adecuados permite que cada acción tenga sentido y que puedas entender cómo evoluciona tu jardín.
+    description: >-
+      Conocer el estado del espacio, planear el trabajo y elegir los recursos
+      adecuados permite que cada acción tenga sentido y que puedas entender cómo
+      evoluciona tu jardín.
     paragraphs: []
-    image: https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1100&q=85
+    image: >-
+      https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1100&q=85
     imageAlt: Paisaje verde con árboles y sendero
     cards: []
     stats: []
@@ -101,23 +97,19 @@ sections:
       - Equipo especializado para tareas cotidianas y trabajos específicos.
       - Propuestas sostenibles considerando el entorno y la vegetación local.
     rows: []
-    quote: ''
-    cite: ''
     buttonLabel: Conoce nuestras soluciones
     buttonHref: /soluciones
   - layout: feature
     eyebrow: Una inversión que florece
     title: Que tu espacio verde esté en buenas manos.
-    description: Hablemos sobre cómo proteger su valor con un plan de atención claro y profesional.
+    description: >-
+      Hablemos sobre cómo proteger su valor con un plan de atención claro y
+      profesional.
     paragraphs: []
-    image: ''
-    imageAlt: ''
     cards: []
     stats: []
     items: []
     points: []
     rows: []
-    quote: ''
-    cite: ''
     buttonLabel: Hablemos de tu proyecto
     buttonHref: /contacto
