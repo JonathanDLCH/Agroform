@@ -1,10 +1,15 @@
 metaTitle: Jardinería integral y paisajismo
-metaDescription: Diseñamos, cuidamos y mantenemos espacios verdes con experiencia, tecnología y vocación ambiental. Conoce AgroForm México.
+metaDescription: >-
+  Diseñamos, cuidamos y mantenemos espacios verdes con experiencia, tecnología y
+  vocación ambiental. Conoce AgroForm México.
 heroEyebrow: AgroForm México · Jardinería integral
 heroTitle: Hacemos crecer
 heroEmphasis: lo que importa.
-heroDescription: Cuidamos tus áreas verdes con experiencia, innovación y una mirada integral al paisaje.
-heroImage: https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1900&q=85
+heroDescription: >-
+  Cuidamos tus áreas verdes con experiencia, innovación y una mirada integral al
+  paisaje.
+heroImage: >-
+  https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1900&q=85
 heroImageAlt: Luz de la mañana entre árboles y vegetación
 heroIndex: '01'
 contactForm:
@@ -13,62 +18,64 @@ contactForm:
   serviceLabel: Servicio de interés
   services: []
   messageLabel: Cuéntanos un poco más
-  consentText: He leído el Aviso de Privacidad y autorizo el uso de mis datos para responder esta solicitud.
+  consentText: >-
+    He leído el Aviso de Privacidad y autorizo el uso de mis datos para
+    responder esta solicitud.
   privacyLabel: Aviso de Privacidad
-  notice: Este formulario prepara un correo en tu aplicación de email; no almacena ni envía tus datos a este sitio.
+  notice: >-
+    Este formulario prepara un correo en tu aplicación de email; no almacena ni
+    envía tus datos a este sitio.
   submitLabel: Preparar correo
 contactDetails:
-  eyebrow: ''
-  title: ''
-  description: ''
-  calendarUrl: ''
-  email: ''
-  addressTitle: ''
-  address: ''
   departments: []
 sections:
   - layout: intro
     eyebrow: Mucho más que jardinería
     title: Un paisaje cuidado cambia todo.
-    description: Desde 2017, ayudamos a transformar y mantener jardines, parques y espacios verdes. Combinamos personal capacitado, supervisión constante y herramientas especializadas para proteger el valor de cada espacio.
+    description: >-
+      Desde 2017, ayudamos a transformar y mantener jardines, parques y espacios
+      verdes. Combinamos personal capacitado, supervisión constante y
+      herramientas especializadas para proteger el valor de cada espacio.
     paragraphs: []
-    image: https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1100&q=85
+    image: >-
+      https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1100&q=85
     imageAlt: Manos expertas cuidando plantas de jardín
     cards: []
     stats: []
     items: []
     points: []
     rows: []
-    quote: ''
-    cite: ''
     buttonLabel: Conoce nuestra historia
     buttonHref: /nosotros
   - layout: cards
     eyebrow: Soluciones a tu medida
     title: Cada espacio tiene su propio ritmo.
-    description: Te acompañamos desde el diagnóstico inicial hasta el cuidado constante, con servicios pensados para tus prioridades y posibilidades.
+    description: >-
+      Te acompañamos desde el diagnóstico inicial hasta el cuidado constante,
+      con servicios pensados para tus prioridades y posibilidades.
     paragraphs: []
-    image: ''
-    imageAlt: ''
     cards:
       - eyebrow: 01 — Diagnóstico
         title: Entendemos tu espacio
-        body: Evaluación técnica del estado de tus áreas verdes y recomendaciones claras para atenderlas.
-        price: ''
+        body: >-
+          Evaluación técnica del estado de tus áreas verdes y recomendaciones
+          claras para atenderlas.
         features: []
         linkLabel: Explorar servicio
         linkHref: /soluciones#diagnostico
       - eyebrow: 02 — Atención
         title: Mejoras con propósito
-        body: Cuadrillas para poda, corte, limpieza, escarda y trabajos correctivos programados.
-        price: ''
+        body: >-
+          Cuadrillas para poda, corte, limpieza, escarda y trabajos correctivos
+          programados.
         features: []
         linkLabel: Explorar servicio
         linkHref: /soluciones#correctivos
       - eyebrow: 03 — Continuidad
         title: Cuidado que perdura
-        body: Tres pólizas flexibles para acompañar el mantenimiento cotidiano o especializado.
-        price: ''
+        body: >-
+          Tres pólizas flexibles para acompañar el mantenimiento cotidiano o
+          especializado.
         features: []
         linkLabel: Comparar pólizas
         linkHref: /soluciones#polizas
@@ -76,18 +83,16 @@ sections:
     items: []
     points: []
     rows: []
-    quote: ''
-    cite: ''
-    buttonLabel: ''
-    buttonHref: ''
   - layout: stats
     eyebrow: La diferencia AgroForm
     title: Naturaleza y tecnología, trabajando juntas.
-    description: Una metodología integral y un equipo atento convierten el mantenimiento en una inversión que puedes cuidar con confianza.
+    description: >-
+      Una metodología integral y un equipo atento convierten el mantenimiento en
+      una inversión que puedes cuidar con confianza.
     paragraphs:
-      - Las métricas de superficie atendida y número de usuarios se publicarán cuando AgroForm confirme las cifras vigentes.
-    image: ''
-    imageAlt: ''
+      - >-
+        Las métricas de superficie atendida y número de usuarios se publicarán
+        cuando AgroForm confirme las cifras vigentes.
     cards: []
     stats:
       - value: '2017'
@@ -101,39 +106,28 @@ sections:
     items: []
     points: []
     rows: []
-    quote: ''
-    cite: ''
-    buttonLabel: ''
-    buttonHref: ''
   - layout: manifesto
-    eyebrow: ''
-    title: ''
-    description: ''
     paragraphs: []
-    image: ''
-    imageAlt: ''
     cards: []
     stats: []
     items: []
     points: []
     rows: []
-    quote: Hacemos que la naturaleza y la tecnología trabajen juntas para superar tus expectativas.
+    quote: >-
+      Hacemos que la naturaleza y la tecnología trabajen juntas para superar tus
+      expectativas.
     cite: La esencia de AgroForm
-    buttonLabel: ''
-    buttonHref: ''
   - layout: feature
     eyebrow: Tu próximo espacio empieza aquí
     title: Hagamos algo verde.
-    description: Cuéntanos qué necesita tu jardín. Nuestro equipo te ayudará a encontrar la mejor forma de cuidarlo.
+    description: >-
+      Cuéntanos qué necesita tu jardín. Nuestro equipo te ayudará a encontrar la
+      mejor forma de cuidarlo.
     paragraphs: []
-    image: ''
-    imageAlt: ''
     cards: []
     stats: []
     items: []
     points: []
     rows: []
-    quote: ''
-    cite: ''
-    buttonLabel: Agenda una conversación
+    buttonLabel: Agenda una reunión
     buttonHref: /contacto
