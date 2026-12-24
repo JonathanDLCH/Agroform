@@ -1,10 +1,15 @@
 metaTitle: Infraestructura y equipo
-metaDescription: Conoce las herramientas, equipos, tecnología y recursos de seguridad que respaldan los servicios de jardinería integral de AgroForm.
+metaDescription: >-
+  Conoce las herramientas, equipos, tecnología y recursos de seguridad que
+  respaldan los servicios de jardinería integral de AgroForm.
 heroEyebrow: Recursos para hacerlo bien
 heroTitle: El equipo correcto
 heroEmphasis: para cada paisaje.
-heroDescription: Herramientas profesionales, logística y protección para trabajar con eficiencia y cuidado.
-heroImage: https://images.unsplash.com/photo-1599685315640-ef2e9c2bbf7c?auto=format&fit=crop&w=1900&q=85
+heroDescription: >-
+  Herramientas profesionales, logística y protección para trabajar con
+  eficiencia y cuidado.
+heroImage: >-
+  https://unsplash.com/es/fotos/hombre-con-camiseta-verde-y-pantalones-negros-sosteniendo-una-pala-negra-y-marron-EkhWxU_pgLo
 heroImageAlt: Herramientas de jardinería listas para trabajar
 heroIndex: '05'
 contactForm:
@@ -13,101 +18,95 @@ contactForm:
   serviceLabel: Servicio de interés
   services: []
   messageLabel: Cuéntanos un poco más
-  consentText: He leído el Aviso de Privacidad y autorizo el uso de mis datos para responder esta solicitud.
+  consentText: >-
+    He leído el Aviso de Privacidad y autorizo el uso de mis datos para
+    responder esta solicitud.
   privacyLabel: Aviso de Privacidad
-  notice: Este formulario prepara un correo en tu aplicación de email; no almacena ni envía tus datos a este sitio.
+  notice: >-
+    Este formulario prepara un correo en tu aplicación de email; no almacena ni
+    envía tus datos a este sitio.
   submitLabel: Preparar correo
 contactDetails:
-  eyebrow: ''
-  title: ''
-  description: ''
-  calendarUrl: ''
-  email: ''
-  addressTitle: ''
-  address: ''
   departments: []
 sections:
   - layout: intro
     eyebrow: Infraestructura
     title: Calidad también significa estar preparados.
-    description: Un resultado sostenible comienza con la selección de herramientas, equipos e insumos adecuados. Nuestra infraestructura nos permite atender desde jardines residenciales hasta áreas verdes de mayor escala.
+    description: >-
+      Un resultado sostenible comienza con la selección de herramientas, equipos
+      e insumos adecuados. Nuestra infraestructura nos permite atender desde
+      jardines residenciales hasta áreas verdes de mayor escala.
     paragraphs:
-      - La asignación de equipo depende del tamaño del proyecto, el tipo de vegetación y el alcance contratado. Los recursos específicos se confirman durante la propuesta.
-    image: https://images.unsplash.com/photo-1599685315640-ef2e9c2bbf7c?auto=format&fit=crop&w=1100&q=85
+      - >-
+        La asignación de equipo depende del tamaño del proyecto, el tipo de
+        vegetación y el alcance contratado. Los recursos específicos se
+        confirman durante la propuesta.
+    image: >-
+      https://images.unsplash.com/photo-1599685315640-ef2e9c2bbf7c?auto=format&fit=crop&w=1100&q=85
     imageAlt: Equipo de jardinería preparado para mantenimiento
     cards: []
     stats: []
     items: []
     points: []
     rows: []
-    quote: ''
-    cite: ''
-    buttonLabel: ''
-    buttonHref: ''
   - layout: cards
     eyebrow: Herramientas y equipamiento
     title: Una solución práctica para cada tarea.
-    description: La selección concreta de herramientas se define según el sitio, su escala, el tipo de vegetación y las condiciones de seguridad.
+    description: >-
+      La selección concreta de herramientas se define según el sitio, su escala,
+      el tipo de vegetación y las condiciones de seguridad.
     paragraphs: []
-    image: ''
-    imageAlt: ''
     cards:
       - eyebrow: 01 — Herramienta manual
         title: Precisión y control
-        body: Tijeras de poda, serruchos, palas, rastrillos, azadas, escardillas, cuchillos de injerto y escobas de jardín.
-        price: ''
+        body: >-
+          Tijeras de poda, serruchos, palas, rastrillos, azadas, escardillas,
+          cuchillos de injerto y escobas de jardín.
         features: []
-        linkLabel: ''
-        linkHref: ''
       - eyebrow: 02 — Equipo motorizado
         title: Potencia donde hace falta
-        body: Cortadoras de césped, desbrozadoras, sopladoras, pulverizadores, motoazadas, podadoras telescópicas y motosierras.
-        price: ''
+        body: >-
+          Cortadoras de césped, desbrozadoras, sopladoras, pulverizadores,
+          motoazadas, podadoras telescópicas y motosierras.
         features: []
-        linkLabel: ''
-        linkHref: ''
       - eyebrow: 03 — Riego y suelo
         title: Recursos para el crecimiento
-        body: Aspersores, sistemas de riego por goteo, bombas, tanques portátiles, fertilizadoras y distribuidores de compost.
-        price: ''
+        body: >-
+          Aspersores, sistemas de riego por goteo, bombas, tanques portátiles,
+          fertilizadoras y distribuidores de compost.
         features: []
-        linkLabel: ''
-        linkHref: ''
       - eyebrow: 04 — Apoyo operativo
         title: Todo en su lugar
-        body: Carretillas, carros de transporte, cajas de herramientas, redes, lonas y mallas de soporte para enredaderas.
-        price: ''
+        body: >-
+          Carretillas, carros de transporte, cajas de herramientas, redes, lonas
+          y mallas de soporte para enredaderas.
         features: []
-        linkLabel: ''
-        linkHref: ''
       - eyebrow: 05 — Vehículos
         title: Logística para cada escala
-        body: Camionetas pickup, camiones ligeros y vehículos utilitarios con remolque, según las necesidades del proyecto.
-        price: ''
+        body: >-
+          Camionetas pickup, camiones ligeros y vehículos utilitarios con
+          remolque, según las necesidades del proyecto.
         features: []
-        linkLabel: ''
-        linkHref: ''
       - eyebrow: 06 — Tecnología
         title: Seguimiento más claro
-        body: Software para planificar servicios y reportear avances; tecnologías adicionales de inspección y monitoreo, sujetas al alcance contratado.
-        price: ''
+        body: >-
+          Software para planificar servicios y reportear avances; tecnologías
+          adicionales de inspección y monitoreo, sujetas al alcance contratado.
         features: []
-        linkLabel: ''
-        linkHref: ''
     stats: []
     items: []
     points: []
     rows: []
-    quote: ''
-    cite: ''
-    buttonLabel: ''
-    buttonHref: ''
   - layout: list
     eyebrow: Seguridad en cada jornada
     title: Las personas siempre van primero.
-    description: El cuidado del espacio también incluye cuidar a quienes lo mantienen. Promovemos el uso de equipo de protección personal y prácticas preventivas según cada tarea.
+    description: >-
+      El cuidado del espacio también incluye cuidar a quienes lo mantienen.
+      Promovemos el uso de equipo de protección personal y prácticas preventivas
+      según cada tarea.
     paragraphs: []
-    image: https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=1100&q=85
+    image: >-
+      https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=1100&q=85
     imageAlt: Personal trabajando entre árboles y vegetación
     cards: []
     stats: []
@@ -118,7 +117,3 @@ sections:
       - Señalización y control del área de trabajo.
       - Capacitación y supervisión preventiva.
     rows: []
-    quote: ''
-    cite: ''
-    buttonLabel: ''
-    buttonHref: ''
