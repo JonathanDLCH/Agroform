@@ -9,8 +9,8 @@ heroDescription: >-
   Herramientas profesionales, logística y protección para trabajar con
   eficiencia y cuidado.
 heroImage: >-
-  https://unsplash.com/es/fotos/hombre-con-camiseta-verde-y-pantalones-negros-sosteniendo-una-pala-negra-y-marron-EkhWxU_pgLo
-heroImageAlt: Herramientas de jardinería listas para trabajar
+  https://images.unsplash.com/photo-1605117882932-f9e32b03fea9?auto=format&fit=crop&w=1900&q=85
+heroImageAlt: Jardinero con camiseta verde trabajando con una pala
 heroIndex: '05'
 contactForm:
   nameLabel: Nombre
@@ -42,8 +42,8 @@ sections:
         vegetación y el alcance contratado. Los recursos específicos se
         confirman durante la propuesta.
     image: >-
-      https://images.unsplash.com/photo-1599685315640-ef2e9c2bbf7c?auto=format&fit=crop&w=1100&q=85
-    imageAlt: Equipo de jardinería preparado para mantenimiento
+      https://images.unsplash.com/photo-1523301551780-cd17359a95d0?auto=format&fit=crop&w=1100&q=85
+    imageAlt: Tijeras de poda junto a guantes de jardinería
     cards: []
     stats: []
     items: []
