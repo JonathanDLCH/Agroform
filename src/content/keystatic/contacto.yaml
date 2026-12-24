@@ -42,12 +42,12 @@ contactDetails:
     Vicente Guerrero 6177
     Colonia Patrimonio, C.P. 72450
   departments:
-    - label: Capital humano
+    - label: capital.humano@agroform.com.mx | 5660331620
       email: capital.humano@agroform.com.mx
-    - label: Contabilidad
-      email: contabilidad@agroform.com.mx
-    - label: Jurídico
-      email: juridico@agroform.com.mx
-    - label: Operaciones
-      email: operaciones@agroform.com.mx
+    - label: facturacion@agroform.com.mx
+      email: facturacion@agroform.com.mx
+    - label: atencion.clientes@agroform.com.mx
+      email: atencion.clientes@agroform.com.mx
+    - label: +52 555 199 9004
+      email: '+525551999004'
 sections: []
