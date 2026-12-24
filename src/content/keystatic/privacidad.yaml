@@ -1,164 +1,147 @@
 metaTitle: Aviso de privacidad y cookies
-metaDescription: Consulta el aviso de privacidad de AgroForm México, los derechos ARCO y el uso de cookies y almacenamiento en este sitio.
+metaDescription: >-
+  Consulta el aviso de privacidad de AgroForm México, los derechos ARCO y el uso
+  de cookies y almacenamiento en este sitio.
 heroEyebrow: Transparencia y confianza
 heroTitle: Aviso de privacidad
-heroEmphasis: ''
-heroDescription: ''
-heroImage: ''
-heroImageAlt: ''
-heroIndex: ''
 contactForm:
   nameLabel: Nombre
   emailLabel: Correo electrónico
   serviceLabel: Servicio de interés
   services: []
   messageLabel: Cuéntanos un poco más
-  consentText: He leído el Aviso de Privacidad y autorizo el uso de mis datos para responder esta solicitud.
+  consentText: >-
+    He leído el Aviso de Privacidad y autorizo el uso de mis datos para
+    responder esta solicitud.
   privacyLabel: Aviso de Privacidad
-  notice: Este formulario prepara un correo en tu aplicación de email; no almacena ni envía tus datos a este sitio.
+  notice: >-
+    Este formulario prepara un correo en tu aplicación de email; no almacena ni
+    envía tus datos a este sitio.
   submitLabel: Preparar correo
 contactDetails:
-  eyebrow: ''
-  title: ''
-  description: ''
-  calendarUrl: ''
-  email: ''
-  addressTitle: ''
-  address: ''
   departments: []
 sections:
   - layout: legal
-    eyebrow: ''
-    title: ''
-    description: En AgroForm México valoramos tu confianza y tratamos tus datos personales con responsabilidad. Este aviso describe qué información podemos recibir cuando te comunicas con nosotros y cómo puedes ejercer tus derechos.
+    description: >-
+      En AgroForm México valoramos tu confianza y tratamos tus datos personales
+      con responsabilidad. Este aviso describe qué información podemos recibir
+      cuando te comunicas con nosotros y cómo puedes ejercer tus derechos.
     paragraphs: []
-    image: ''
-    imageAlt: ''
     cards: []
     stats: []
     items: []
     points: []
     rows: []
-    quote: ''
-    cite: ''
-    buttonLabel: ''
-    buttonHref: ''
   - layout: legal
-    eyebrow: ''
     title: 1. Responsable y domicilio
-    description: El responsable del tratamiento es [razón social completa por confirmar], operando comercialmente como AgroForm México, con domicilio en Vicente Guerrero 6177, colonia Patrimonio, C.P. 72450, [municipio y estado por confirmar]. Para consultas de privacidad, escribe a ventas@agroform.com.mx. Debe confirmarse un canal específico para derechos ARCO antes de la publicación definitiva.
+    description: >-
+      El responsable del tratamiento es [razón social completa por confirmar],
+      operando comercialmente como AgroForm México, con domicilio en Vicente
+      Guerrero 6177, colonia Patrimonio, C.P. 72450. Para consultas de
+      privacidad, escribe a ventas@agroform.com.mx. Debe confirmarse un canal
+      específico para derechos ARCO antes de la publicación definitiva.
     paragraphs: []
-    image: ''
-    imageAlt: ''
     cards: []
     stats: []
     items: []
     points: []
     rows: []
-    quote: ''
-    cite: ''
-    buttonLabel: ''
-    buttonHref: ''
   - layout: legal
-    eyebrow: ''
     title: 2. Datos que podemos recibir
-    description: "Si nos contactas, podemos recibir nombre, correo electrónico, servicio de interés y la información que incluyas voluntariamente en tu mensaje. Este sitio no tiene una base de datos ni envía el formulario a un servidor: el formulario de contacto prepara un correo en la aplicación de email del usuario."
+    description: >-
+      Si nos contactas, podemos recibir nombre, correo electrónico, servicio de
+      interés y la información que incluyas voluntariamente en tu mensaje. Este
+      sitio no tiene una base de datos ni envía el formulario a un servidor: el
+      formulario de contacto prepara un correo en la aplicación de email del
+      usuario.
     paragraphs: []
-    image: ''
-    imageAlt: ''
     cards: []
     stats: []
     items: []
     points: []
     rows: []
-    quote: ''
-    cite: ''
-    buttonLabel: ''
-    buttonHref: ''
   - layout: legal
-    eyebrow: ''
     title: 3. Finalidades
-    description: ''
     paragraphs: []
-    image: ''
-    imageAlt: ''
     cards: []
     stats: []
     items: []
     points:
-      - 'Primarias: responder solicitudes, dar seguimiento a cotizaciones, agendar visitas y prestar los servicios que solicites.'
-      - 'Secundarias: enviar información sobre servicios relacionados, únicamente cuando corresponda y con la opción de solicitar que no se use tu información para este fin.'
+      - >-
+        Primarias: responder solicitudes, dar seguimiento a cotizaciones,
+        agendar visitas y prestar los servicios que solicites.
+      - >-
+        Secundarias: enviar información sobre servicios relacionados, únicamente
+        cuando corresponda y con la opción de solicitar que no se use tu
+        información para este fin.
     rows: []
-    quote: ''
-    cite: ''
-    buttonLabel: ''
-    buttonHref: ''
   - layout: legal
-    eyebrow: ''
     title: 4. Derechos ARCO y revocación
-    description: Puedes solicitar acceso, rectificación, cancelación u oposición al tratamiento de tus datos, así como revocar el consentimiento cuando resulte aplicable. Envía tu solicitud a ventas@agroform.com.mx con el asunto “Privacidad / derechos ARCO”. AgroForm debe confirmar la identidad del responsable, el procedimiento, los requisitos de acreditación y los plazos aplicables antes de poner este aviso en operación.
+    description: >-
+      Puedes solicitar acceso, rectificación, cancelación u oposición al
+      tratamiento de tus datos, así como revocar el consentimiento cuando
+      resulte aplicable. Envía tu solicitud a ventas@agroform.com.mx con el
+      asunto “Privacidad / derechos ARCO”. AgroForm debe confirmar la identidad
+      del responsable, el procedimiento, los requisitos de acreditación y los
+      plazos aplicables antes de poner este aviso en operación.
     paragraphs: []
-    image: ''
-    imageAlt: ''
     cards: []
     stats: []
     items: []
     points: []
     rows: []
-    quote: ''
-    cite: ''
-    buttonLabel: ''
-    buttonHref: ''
   - layout: legal
-    eyebrow: ''
     title: 5. Transferencias y conservación
-    description: El sitio no transfiere datos desde un formulario a terceros, porque no almacena ni transmite el contenido. Si una relación comercial requiere compartir datos con proveedores o terceros, se informará previamente el destinatario, la finalidad y, cuando sea necesario, se solicitará el consentimiento correspondiente. Los plazos de conservación dependerán de la relación y de las obligaciones aplicables, y deben definirse en los procedimientos internos de AgroForm.
+    description: >-
+      El sitio no transfiere datos desde un formulario a terceros, porque no
+      almacena ni transmite el contenido. Si una relación comercial requiere
+      compartir datos con proveedores o terceros, se informará previamente el
+      destinatario, la finalidad y, cuando sea necesario, se solicitará el
+      consentimiento correspondiente. Los plazos de conservación dependerán de
+      la relación y de las obligaciones aplicables, y deben definirse en los
+      procedimientos internos de AgroForm.
     paragraphs: []
-    image: ''
-    imageAlt: ''
     cards: []
     stats: []
     items: []
     points: []
     rows: []
-    quote: ''
-    cite: ''
-    buttonLabel: ''
-    buttonHref: ''
   - layout: legal
-    eyebrow: ''
     title: 6. Cookies y tecnologías similares
-    description: Actualmente este sitio no integra herramientas analíticas ni publicidad de terceros. El aviso de preferencias guarda una elección local en el navegador (localStorage); estrictamente hablando, es almacenamiento local y no una cookie. Los servicios externos enlazados, como Google Calendar o imágenes servidas por Unsplash, pueden aplicar sus propias tecnologías cuando los visitas; consulta sus políticas antes de usarlos.
+    description: >-
+      Actualmente este sitio no integra herramientas analíticas ni publicidad de
+      terceros. El aviso de preferencias guarda una elección local en el
+      navegador (localStorage); estrictamente hablando, es almacenamiento local
+      y no una cookie. Los servicios externos enlazados, como Google Calendar o
+      imágenes servidas por Unsplash, pueden aplicar sus propias tecnologías
+      cuando los visitas; consulta sus políticas antes de usarlos.
     paragraphs:
-      - Puedes aceptar o rechazar el almacenamiento de preferencia desde el aviso de este sitio. Como no hay cookies opcionales activas, la opción de personalización no habilita seguimiento analítico ni publicitario. También puedes borrar el almacenamiento local desde la configuración de tu navegador.
-    image: ''
-    imageAlt: ''
+      - >-
+        Puedes aceptar o rechazar el almacenamiento de preferencia desde el
+        aviso de este sitio. Como no hay cookies opcionales activas, la opción
+        de personalización no habilita seguimiento analítico ni publicitario.
+        También puedes borrar el almacenamiento local desde la configuración de
+        tu navegador.
     cards: []
     stats: []
     items: []
     points:
-      - 'Técnicas: necesarias para recordar la preferencia del aviso en este navegador.'
+      - >-
+        Técnicas: necesarias para recordar la preferencia del aviso en este
+        navegador.
       - 'Analíticas: actualmente no se utilizan.'
       - 'Publicitarias: actualmente no se utilizan.'
     rows: []
-    quote: ''
-    cite: ''
-    buttonLabel: ''
-    buttonHref: ''
   - layout: legal
-    eyebrow: ''
     title: 7. Cambios a este aviso
-    description: 'Este aviso puede actualizarse para reflejar cambios legales, operativos o tecnológicos. La versión vigente se publicará en esta página con su fecha de actualización: [fecha por definir por AgroForm].'
+    description: >-
+      Este aviso puede actualizarse para reflejar cambios legales, operativos o
+      tecnológicos. La versión vigente se publicará en esta página con su fecha
+      de actualización: [fecha por definir por AgroForm].
     paragraphs:
       - Consulta también los términos del servicio en /terminos.
-    image: ''
-    imageAlt: ''
     cards: []
     stats: []
     items: []
     points: []
     rows: []
-    quote: ''
-    cite: ''
-    buttonLabel: ''
-    buttonHref: ''
